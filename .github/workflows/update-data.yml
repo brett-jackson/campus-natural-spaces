@@ -1,0 +1,80 @@
+name: Update iNaturalist data
+
+# Refreshes the static data files the site serves and commits them when anything changed.
+#   Hourly: trends (when a month has completed), signature species, species network (~40 requests)
+#   Daily:  also recomputes every month of the trends, counts the How to Help tasks (~40 more) and
+#           refreshes the eBird records from GBIF (scripts/update_gbif.py, a few hundred GBIF requests)
+#   Manual (Run workflow): everything, including space boundaries, which rarely change
+# Requests are spaced 1 second apart and repeated ones are shared through a short-lived
+# cache (scripts/areas.py), well within iNaturalist's API guidelines.
+on:
+  schedule:
+    - cron: "17 * * * *"  # hourly, off the top of the hour when GitHub's scheduler is busiest
+    - cron: "47 9 * * *"  # daily, early morning in Colorado
+  workflow_dispatch: # allow a manual run from the Actions tab
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+
+env:
+  HOURLY: ${{ github.event_name == 'schedule' && github.event.schedule == '17 * * * *' }}
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      # Each data step may fail on its own (an iNaturalist outage, say) without losing the
+      # others' updates; the commit step always runs. Order matters: later scripts read the
+      # boundaries and the trends caches' stand-in boxes.
+      - name: Update boundaries
+        if: github.event_name == 'workflow_dispatch'
+        continue-on-error: true
+        run: python3 scripts/update_boundaries.py
+
+      - name: Update trends caches
+        continue-on-error: true
+        run: |
+          if [ "$HOURLY" = "true" ]; then
+            python3 scripts/update_trends_cache.py --if-missing  # only when a month has completed
+          else
+            python3 scripts/update_trends_cache.py               # recompute every month (late uploads, new IDs)
+          fi
+
+      - name: Update featured species
+        continue-on-error: true
+        run: python3 scripts/update_featured_species.py
+
+      - name: Update GBIF records
+        if: env.HOURLY != 'true'
+        continue-on-error: true
+        run: python3 scripts/update_gbif.py  # before the species network, which adds its bird records
+
+      - name: Update species network
+        continue-on-error: true
+        run: python3 scripts/update_species_network.py
+
+      - name: Update help tasks
+        if: env.HOURLY != 'true'
+        continue-on-error: true
+        run: python3 scripts/update_help_tasks.py
+
+      - name: Commit changes
+        if: always()
+        run: |
+          git add js/boundaries.js js/featured_species.js js/species_network.js js/help_tasks.js spaces/*/trends_cache.js
+          if [ -f data/gbif_records.json ]; then git add data/gbif_records.json; fi
+          if git diff --cached --quiet; then
+            echo "No data changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update iNaturalist data"
+          git push

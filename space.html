@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Natural Space</title>
+  <meta name="description" content="A natural space on or near the Colorado State University campus in Fort Collins.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <a class="back" href="index.html">&larr; All natural spaces</a>
+      <h1 class="space-name" id="space-title">Natural Space</h1>
+      <p class="space-subtitle" id="space-subtitle"></p>
+      <figure class="corridor-mini">
+        <div class="corridor-map" id="corridor-map" role="img" aria-label="Map of the corridor's natural spaces, with this one highlighted"></div>
+        <figcaption>The corridor · imagery © Esri</figcaption>
+      </figure>
+      <nav class="section-nav" id="section-nav" aria-label="Sections"></nav>
+    </aside>
+    <main>
+      <div class="space-hero" id="space-hero"></div>
+      <section class="page-section" id="how-to-help">
+        <h2>How to Help</h2>
+        <div class="help-cards" id="help-cards"></div>
+      </section>
+      <section class="page-section" id="top-observers">
+        <h2>Top Observers<img class="source-logo" src="images/logos/inaturalist.png" alt="iNaturalist data" title="Compiled from iNaturalist"></h2>
+        <div class="segmented" id="observer-metric" role="group" aria-label="Rank observers by">
+          <button type="button" data-metric="observations" aria-pressed="true">Observations</button>
+          <button type="button" data-metric="species" aria-pressed="false">Species</button>
+        </div>
+        <ol class="observers" id="observers"></ol>
+      </section>
+      <section class="page-section" id="recent-observations">
+        <h2>Recent Observations<img class="source-logo" src="images/logos/inaturalist.png" alt="iNaturalist data" title="Compiled from iNaturalist"></h2>
+        <div class="carousel" id="carousel">
+          <button class="arrow" id="prev" aria-label="Newer observations" disabled>&#8249;</button>
+          <div class="mosaic" id="grid" role="region" aria-label="Activity"></div>
+          <button class="arrow" id="next" aria-label="Older observations" disabled>&#8250;</button>
+        </div>
+      </section>
+      <section class="page-section" id="trends">
+        <h2>Trends<img class="source-logo" src="images/logos/inaturalist.png" alt="iNaturalist data" title="Compiled from iNaturalist"></h2>
+        <div class="segmented" id="trend-metric" role="group" aria-label="Show trend of">
+          <button type="button" data-metric="observations" aria-pressed="true">Observations</button>
+          <button type="button" data-metric="species" aria-pressed="false">Species</button>
+          <button type="button" data-metric="observers" aria-pressed="false">Observers</button>
+        </div>
+        <div class="segmented" id="trend-view" role="group" aria-label="Show as">
+          <button type="button" data-view="total" aria-pressed="true">Running total</button>
+          <button type="button" data-view="month" aria-pressed="false">Per month</button>
+        </div>
+        <div id="trend-body">
+          <figure class="trend-chart" id="trend-chart">
+            <div class="trend-tooltip" id="trend-tooltip" hidden></div>
+          </figure>
+          <p class="trend-note"><span id="trend-status" aria-live="polite"></span> <span id="trend-caption">Running totals at the end of each month</span>, verifiable observations only.<span class="trend-key" id="trend-key" hidden>Bioblitz</span></p>
+          <p class="trend-note" id="trend-events-note" hidden></p>
+          <details class="trend-data">
+            <summary>Show data table</summary>
+            <div class="trend-table-wrap"><table id="trend-table"></table></div>
+          </details>
+        </div>
+      </section>
+      <section class="page-section" id="signature-species">
+        <h2>Signature Species</h2>
+        <div id="signature-list"></div>
+      </section>
+      <section class="page-section" id="corridor-connections">
+        <h2>Corridor Connections</h2>
+        <div id="connections-body"></div>
+      </section>
+      <section class="page-section" id="data">
+        <h2>Data</h2>
+        <div id="data-body"></div>
+      </section>
+      <footer class="credits" id="credits"></footer>
+    </main>
+  </div>
+  <script src="js/spaces.js"></script>
+  <script>
+    // Look up the space from ?id=…, expose its settings to the page scripts, then load them in order
+    const SPACE = (window.SPACES || []).find((spc) => spc.id === new URLSearchParams(location.search).get("id"));
+    const SPACE_NAME = SPACE?.title;
+    const SPACE_SUBTITLE = SPACE?.subtitle;
+    const PLACE_ID = SPACE?.place_id;
+
+    if (!SPACE) {
+      document.title = "Natural space not found";
+      const msg = document.createElement("p");
+      msg.className = "empty";
+      msg.append("That natural space wasn't found. ");
+      const link = document.createElement("a");
+      link.href = "index.html";
+      link.textContent = "See all natural spaces";
+      msg.appendChild(link);
+      document.querySelector("main").replaceChildren(msg);
+      document.getElementById("space-title").textContent = "Not found";
+      document.querySelector(".corridor-mini")?.remove();
+    } else {
+      document.title = SPACE_NAME;
+      document.querySelector('meta[name="description"]').content =
+        `Wildlife recorded at ${SPACE_NAME}${SPACE_SUBTITLE ? " in " + SPACE_SUBTITLE : ""}, how it compares with neighboring natural spaces, and how to help.`;
+      document.getElementById("space-title").textContent = SPACE_NAME;
+      const subtitle = document.getElementById("space-subtitle");
+      if (SPACE_SUBTITLE) subtitle.textContent = SPACE_SUBTITLE;
+      else subtitle.remove();
+      [
+        "js/queries.js",
+        "spaces/" + SPACE.id + "/trends_cache.js", // optional; a missing cache just means more live requests
+        "js/area.js",
+        "js/space_hero.js",
+        "js/top_observers.js",
+        "js/names.js",
+        "js/site_viz.js",
+        "js/bioblitzes.js",
+        "js/trends.js",
+        "https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js",
+        "js/boundaries.js",
+        "js/featured_species.js",
+        "js/species_network.js",
+        "js/network.js",
+        "js/panels.js",
+        "js/space_corridor.js",
+        "js/help_tasks.js",
+        "js/help.js",
+        "js/data_export.js",
+        "js/sections.js",
+      ].forEach((src) => {
+        const script = document.createElement("script");
+        script.src = src;
+        script.async = false; // run in the order listed
+        document.body.appendChild(script);
+      });
+    }
+  </script>
+</body>
+</html>
