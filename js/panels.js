@@ -8,6 +8,30 @@ const NETWORK_DATA = window.SPECIES_NETWORK || { groups: [], species: {}, by_spa
 const GROUP_ORDER = ["birds", "bees", "lepidoptera"];
 NETWORK_DATA.groups.sort((a, b) => (GROUP_ORDER.indexOf(a.id) + 1 || 99) - (GROUP_ORDER.indexOf(b.id) + 1 || 99));
 
+// Spaces with a map point. A space with `parent` is an area inside that space: it is shown
+// and compared only alongside the parent's other areas ("peers"), never with the top level.
+const MAPPED_SPACES = (window.SPACES || []).filter((spc) => Array.isArray(spc.location) && spc.location.length === 2);
+
+function areasOf(parent_id) {
+    return MAPPED_SPACES.filter((spc) => spc.parent === parent_id);
+}
+
+function peersOf(spc) {
+    return MAPPED_SPACES.filter((o) => (o.parent || null) === (spc.parent || null));
+}
+
+// The equal-effort numbers for one level: the top-level spaces, or one space's areas
+function equalEffortIn(parent_id, group_id) {
+    return parent_id ? NETWORK_DATA.equal_effort_in?.[parent_id]?.[group_id] : NETWORK_DATA.equal_effort?.[group_id];
+}
+
+// A landing page view as its hash (without "#"): a group, optionally inside a space's areas,
+// with a space or a pair selected. Areas live under their parent: "birds/csu-campus/csu-lagoon".
+function landingHash(group_id, spc = null, other = null) {
+    const scope = spc?.parent ? spc.parent + "/" : "";
+    return group_id + "/" + scope + (spc ? spc.id + (other ? "~" + other.id : "") : "");
+}
+
 function shortName(spc) {
     return spc.title.replace(/ (Natural Area|Open Space)$/, "");
 }
@@ -56,7 +80,7 @@ function signatureSection(spc, heading_tag = "h3", limit = Infinity) {
         parts.push(el("p", "panel-hint", "Not enough observations here yet."));
         return parts;
     }
-    parts.push(el("p", "panel-lede", "Species seen here more than at other spaces."));
+    parts.push(el("p", "panel-lede", `Species seen here more than at other ${spc.parent ? "areas" : "spaces"}.`));
     const ol = el("ol", "featured-species");
     list.slice(0, limit).forEach((sp) => {
         // Its iNaturalist observations at this site; an eBird-only bird has none, so its species page
@@ -83,7 +107,8 @@ function signatureSection(spc, heading_tag = "h3", limit = Infinity) {
         if (display.scientific) common.classList.add("scientific");
         text.appendChild(common);
         if (sp.common_name) text.appendChild(el("span", "featured-sci", sp.name));
-        const where = sp.spaces === 1 ? "only here" : `in ${sp.spaces} of ${FEATURED.spaces_compared} spaces`;
+        const compared = spc.parent ? FEATURED.spaces_compared_in?.[spc.parent] : FEATURED.spaces_compared;
+        const where = sp.spaces === 1 ? "only here" : `in ${sp.spaces} of ${compared} ${spc.parent ? "areas" : "spaces"}`;
         // Counts: iNaturalist observations, eBird records, or (for birds on both) records of either
         const n = sp.count.toLocaleString();
         const counted = sp.ebird_only ? `${n} eBird ${sp.count === 1 ? "record" : "records"}`

@@ -21,7 +21,8 @@ iNaturalist observations plus, for birds, eBird records (data/gbif_records.json)
 (native and unknown-status species stay). To be featured, a species needs at least
 MIN_OBSERVATIONS observations in the space, or at least one Research Grade one there;
 every species still counts toward the rest-of-corridor totals, so the filter doesn't change what's unique. A space whose trends cache is a bounding-box stand-in (its place isn't
-indexed yet) is counted over that same box.
+indexed yet) is counted over that same box. Areas inside a space (`parent` in js/spaces.js)
+are scored against that space's other areas instead ("spaces_compared_in").
 
     python3 scripts/update_featured_species.py
 """
@@ -32,7 +33,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))  # for areas.py, even under python -I
 from areas import (ROOT, API_V1, all_observations, area_for, exclusions, inat_get, introduced_species,  # noqa: E402
-                   is_hybrid, read_json, read_spaces, species_counts)
+                   is_hybrid, levels, read_json, read_spaces, species_counts)
 
 USER_AGENT = "campus-natural-spaces featured species (iNaturalist user: brettjackson)"
 TOP_N = 10
@@ -53,6 +54,62 @@ def counts_from_observations(space, area):
         if obs.get("quality_grade") == "research":
             research[taxon["id"]] = research.get(taxon["id"], 0) + 1
     return counts, research
+
+
+def score_level(active, by_space, research, ebird, inat_total, ebird_total, featured):
+    """Score the species of `active` spaces against each other, filling featured[space]; returns
+    how many spaces were compared."""
+    n = len(active)
+    df = {}  # spaces each species was recorded in, by either source (shown as "in N of M spaces")
+    inat_corridor, ebird_corridor = {}, {}  # species -> records across every active space, per source
+    for sid in active:
+        for taxon_id, (count, _) in by_space[sid].items():
+            df[taxon_id] = df.get(taxon_id, 0) + 1
+            from_ebird = ebird.get(sid, {}).get(taxon_id, 0)
+            inat_corridor[taxon_id] = inat_corridor.get(taxon_id, 0) + count - from_ebird
+            ebird_corridor[taxon_id] = ebird_corridor.get(taxon_id, 0) + from_ebird
+    inat_all = sum(inat_total.get(sid, 0) for sid in active)
+    ebird_all = sum(ebird_total.get(sid, 0) for sid in active)
+
+    def characteristic(n_here, total_here, n_corridor, total_corridor):
+        """Share here x log(share here / share in the rest of the corridor), within one source."""
+        if not n_here or not total_here:
+            return 0.0
+        p_here = n_here / total_here
+        p_rest = (n_corridor - n_here + 1) / (total_corridor - total_here + 1)
+        return p_here * math.log(p_here / p_rest) if p_here > p_rest else 0.0
+
+    for sid in active:
+        scored = []
+        for taxon_id, (count, taxon) in by_space[sid].items():
+            if count < MIN_OBSERVATIONS and not research[sid].get(taxon_id):
+                continue  # too few sightings to feature, and none confirmed
+            from_ebird = ebird.get(sid, {}).get(taxon_id, 0)
+            score = max(
+                characteristic(count - from_ebird, inat_total.get(sid, 0), inat_corridor[taxon_id], inat_all),
+                characteristic(from_ebird, ebird_total.get(sid, 0), ebird_corridor[taxon_id], ebird_all),
+            ) * math.log(n / df[taxon_id]) ** IDF_POWER
+            if score > 0:
+                scored.append((score, count, taxon))
+        scored.sort(key=lambda s: (-s[0], -s[1], s[2]["name"]))
+        featured[sid] = []
+        for score, count, taxon in scored[:TOP_N]:
+            photo = taxon.get("default_photo") or {}
+            featured[sid].append({
+                "taxon_id": taxon["id"],
+                "name": taxon["name"],
+                "common_name": taxon.get("preferred_common_name") or "",
+                "photo": photo.get("square_url") or "",
+                "attribution": photo.get("attribution") or "",
+                "count": count,  # iNaturalist observations plus eBird records
+                "ebird_count": ebird.get(sid, {}).get(taxon["id"], 0),
+                "ebird_only": ebird.get(sid, {}).get(taxon["id"], 0) == count,
+                "research_grade": research[sid].get(taxon["id"], 0),
+                "spaces": df[taxon["id"]],
+                "score": round(score, 6),
+            })
+
+    return n
 
 
 def main():
@@ -124,64 +181,21 @@ def main():
                 else:
                     del counts[key]  # couldn't look it up; leave it out rather than show a blank
 
-    # Only spaces with any observations take part
-    active = [sid for sid, counts in by_space.items() if counts]
-    n = len(active)
-    df = {}  # spaces each species was recorded in, by either source (shown as "in N of M spaces")
-    inat_corridor, ebird_corridor = {}, {}  # species -> records across every active space, per source
-    for sid in active:
-        for taxon_id, (count, _) in by_space[sid].items():
-            df[taxon_id] = df.get(taxon_id, 0) + 1
-            from_ebird = ebird.get(sid, {}).get(taxon_id, 0)
-            inat_corridor[taxon_id] = inat_corridor.get(taxon_id, 0) + count - from_ebird
-            ebird_corridor[taxon_id] = ebird_corridor.get(taxon_id, 0) + from_ebird
-    inat_all = sum(inat_total.get(sid, 0) for sid in active)
-    ebird_all = sum(ebird_total.get(sid, 0) for sid in active)
-
-    def characteristic(n_here, total_here, n_corridor, total_corridor):
-        """Share here x log(share here / share in the rest of the corridor), within one source."""
-        if not n_here or not total_here:
-            return 0.0
-        p_here = n_here / total_here
-        p_rest = (n_corridor - n_here + 1) / (total_corridor - total_here + 1)
-        return p_here * math.log(p_here / p_rest) if p_here > p_rest else 0.0
-
-    featured = {}
-    for sid in active:
-        scored = []
-        for taxon_id, (count, taxon) in by_space[sid].items():
-            if count < MIN_OBSERVATIONS and not research[sid].get(taxon_id):
-                continue  # too few sightings to feature, and none confirmed
-            from_ebird = ebird.get(sid, {}).get(taxon_id, 0)
-            score = max(
-                characteristic(count - from_ebird, inat_total.get(sid, 0), inat_corridor[taxon_id], inat_all),
-                characteristic(from_ebird, ebird_total.get(sid, 0), ebird_corridor[taxon_id], ebird_all),
-            ) * math.log(n / df[taxon_id]) ** IDF_POWER
-            if score > 0:
-                scored.append((score, count, taxon))
-        scored.sort(key=lambda s: (-s[0], -s[1], s[2]["name"]))
-        featured[sid] = []
-        for score, count, taxon in scored[:TOP_N]:
-            photo = taxon.get("default_photo") or {}
-            featured[sid].append({
-                "taxon_id": taxon["id"],
-                "name": taxon["name"],
-                "common_name": taxon.get("preferred_common_name") or "",
-                "photo": photo.get("square_url") or "",
-                "attribution": photo.get("attribution") or "",
-                "count": count,  # iNaturalist observations plus eBird records
-                "ebird_count": ebird.get(sid, {}).get(taxon["id"], 0),
-                "ebird_only": ebird.get(sid, {}).get(taxon["id"], 0) == count,
-                "research_grade": research[sid].get(taxon["id"], 0),
-                "spaces": df[taxon["id"]],
-                "score": round(score, 6),
-            })
+    # Scored within each level: the top-level spaces against each other, and each space's own
+    # areas against each other (an area is part of its parent, so never compared with it)
+    featured, compared_in, n_top = {}, {}, 0
+    for parent, level_ids in levels(spaces).items():
+        n = score_level([sid for sid in level_ids if by_space[sid]], by_space, research, ebird, inat_total, ebird_total, featured)
+        if parent is None:
+            n_top = n
+        else:
+            compared_in[parent] = n
 
     OUT.write_text(
         "// Generated by scripts/update_featured_species.py: each space's most characteristic species\n"
-        f"window.FEATURED_SPECIES = {json.dumps({'spaces_compared': n, 'excludes_introduced_in': 'Colorado', 'by_space': featured}, indent=1)};\n"
+        f"window.FEATURED_SPECIES = {json.dumps({'spaces_compared': n_top, 'spaces_compared_in': compared_in, 'excludes_introduced_in': 'Colorado', 'by_space': featured}, indent=1)};\n"
     )
-    print(f"wrote {OUT.relative_to(ROOT)} ({n} spaces compared)")
+    print(f"wrote {OUT.relative_to(ROOT)} ({n_top} spaces compared)")
 
 
 if __name__ == "__main__":

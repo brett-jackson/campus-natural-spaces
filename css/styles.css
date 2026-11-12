@@ -757,3 +757,47 @@ html { scroll-behavior: smooth; }
     .medal { width: 28px; height: 28px; font-size: 0.8rem; right: -8px; bottom: -8px; }
     .observer-count strong { font-size: 1.2rem; }
 }
+
+/* Spaces with areas inside them: a double ring on the dot, an "areas" button in its label,
+   and, once zoomed in, the space's own outline framing its areas and a way back out */
+.map-card.has-areas { box-shadow: 0 0 0 2px rgba(16, 22, 28, 0.85), 0 0 0 4px #fff, 0 3px 10px rgba(0, 0, 0, 0.45); }
+.map-label .map-areas {
+    margin-left: 6px;
+    padding: 0 6px;
+    border: 1px solid var(--hover-outline);
+    border-radius: 999px;
+    background: none;
+    color: var(--hover-outline);
+    font: inherit;
+    font-size: 11px;
+    cursor: pointer;
+    pointer-events: auto;
+}
+.map-label .map-areas:hover { background: var(--hover-outline); color: var(--bg); }
+.map-label .map-areas:focus-visible { outline: 2px solid var(--hover-outline); outline-offset: 2px; }
+.space-frame { stroke: #fff; stroke-width: 2; stroke-opacity: 0.7; stroke-dasharray: 6 5; fill: none; }
+.map-scope { display: flex; align-items: center; gap: 8px; padding: 4px 6px 4px 4px; border-radius: 8px; background: rgba(16, 22, 28, 0.85); color: var(--text); font-size: 0.85rem; }
+.map-scope button { padding: 4px 10px; border: none; border-radius: 6px; background: var(--text); color: var(--bg); font: inherit; font-weight: 600; cursor: pointer; }
+.map-scope button:hover { background: var(--hover-outline); }
+.map-scope button:focus-visible { outline: 3px solid var(--hover-outline); outline-offset: 2px; }
+.map-scope-name { font-weight: 600; }
+
+.panel-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 12px 0 2px; }
+.panel-actions .panel-explore { margin: 0; }
+.panel-areas {
+    padding: 6px 13px;
+    border: 1px solid var(--hover-outline);
+    border-radius: 999px;
+    background: none;
+    color: var(--hover-outline);
+    font: inherit;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+.panel-areas:hover { background: var(--hover-outline); color: var(--bg); }
+.panel-areas:focus-visible { outline: 3px solid var(--hover-outline); outline-offset: 2px; }
+.network-areas { display: block; margin: -2px 0 8px; padding: 0; border: none; background: none; color: var(--hover-outline); font: inherit; font-size: 0.8rem; cursor: pointer; }
+.network-areas:hover { text-decoration: underline; }
+.network-areas:focus-visible { outline: 3px solid var(--hover-outline); outline-offset: 2px; border-radius: 4px; }
+.panel-actions + .panel-lede { margin-top: 14px; }

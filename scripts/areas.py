@@ -76,6 +76,15 @@ def read_spaces():
     return spaces
 
 
+def levels(spaces):
+    """Spaces grouped for comparison: {None: top-level ids, parent id: that parent's area ids}.
+    Areas inside a space (`parent`) are compared only with each other, never with the top level."""
+    out = {}
+    for spc in spaces:
+        out.setdefault(spc.get("parent"), []).append(spc["id"])
+    return out
+
+
 def box_params(corners):
     """Two opposite [lat, lng] corners -> iNaturalist's nelat/nelng/swlat/swlng parameters."""
     (lat1, lng1), (lat2, lng2) = corners

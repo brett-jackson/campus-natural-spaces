@@ -35,7 +35,7 @@ window.HELP_TASKS = {
   "lee-martinez": {
    "phenology": 649,
    "pollinator_plants": 106,
-   "needs_id": 574
+   "needs_id": 573
   },
   "mcmurry": {
    "phenology": 611,
@@ -61,6 +61,36 @@ window.HELP_TASKS = {
    "phenology": 645,
    "pollinator_plants": 27,
    "needs_id": 365
+  },
+  "csu-lagoon": {
+   "phenology": 531,
+   "pollinator_plants": 25,
+   "needs_id": 461
+  },
+  "csu-central": {
+   "phenology": 387,
+   "pollinator_plants": 298,
+   "needs_id": 713
+  },
+  "csu-arboretum": {
+   "phenology": 196,
+   "pollinator_plants": 132,
+   "needs_id": 293
+  },
+  "csu-academic-village": {
+   "phenology": 21,
+   "pollinator_plants": 98,
+   "needs_id": 60
+  },
+  "csu-plant-growth": {
+   "phenology": 168,
+   "pollinator_plants": 13,
+   "needs_id": 158
+  },
+  "csu-biology": {
+   "phenology": 123,
+   "pollinator_plants": 57,
+   "needs_id": 228
   }
  }
 };

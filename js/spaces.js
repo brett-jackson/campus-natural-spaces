@@ -5,6 +5,8 @@
 // and either kind can list `exclude`: boxes in the same format whose observations are ignored.
 // Optional: `image` (a photo of the place) and `thumb` (a 96px-wide copy for the map's dots).
 // The boxes here are each area's bounding box from OpenStreetMap.
+// A space with `parent` is an area inside that space: the landing map shows it only when the
+// parent's areas are opened, and it is compared only with the parent's other areas.
 window.SPACES = [
   {
     "id": "csu-campus",
@@ -236,5 +238,11 @@ window.SPACES = [
       40.5658,
       -105.1484
     ]
-  }
+  },
+  {"id": "csu-lagoon", "title": "The Lagoon", "subtitle": "CSU Main Campus", "parent": "csu-campus", "bbox": [[40.5766, -105.0873], [40.5742, -105.0852]], "description": "", "location": [40.5754, -105.0862]},
+  {"id": "csu-central", "title": "Central Campus Grounds", "subtitle": "CSU Main Campus", "parent": "csu-campus", "bbox": [[40.5752, -105.0842], [40.5725, -105.0805]], "description": "", "location": [40.5738, -105.0824]},
+  {"id": "csu-arboretum", "title": "CSU Arboretum", "subtitle": "CSU Main Campus", "parent": "csu-campus", "bbox": [[40.5712, -105.0935], [40.5685, -105.0905]], "description": "", "location": [40.5698, -105.0919]},
+  {"id": "csu-academic-village", "title": "Academic Village", "subtitle": "CSU Main Campus", "parent": "csu-campus", "bbox": [[40.5728, -105.0918], [40.5713, -105.0893]], "description": "", "location": [40.572, -105.0906]},
+  {"id": "csu-plant-growth", "title": "Plant Growth Facility", "subtitle": "CSU Main Campus", "parent": "csu-campus", "bbox": [[40.5723, -105.082], [40.571, -105.08]], "description": "", "location": [40.5717, -105.0811]},
+  {"id": "csu-biology", "title": "Biology Area", "subtitle": "CSU Main Campus", "parent": "csu-campus", "bbox": [[40.5709, -105.0848], [40.5695, -105.08]], "description": "", "location": [40.5703, -105.0822]}
 ];

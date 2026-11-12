@@ -5,12 +5,16 @@
 // map, Leaflet and js/boundaries.js.
 
 (function () {
-    const all_spaces = (window.SPACES || []).filter((spc) => Array.isArray(spc.location) && spc.location.length === 2);
+    // An area inside a space is compared with, and mapped among, the parent's other areas
+    const all_spaces = peersOf(SPACE);
     const landing = (hash) => "index.html#" + hash;
 
     // "← All natural spaces" returns to the map with this space selected
     const first_group = NETWORK_DATA.groups[0]?.id;
-    if (first_group) document.querySelector(".sidebar .back")?.setAttribute("href", landing(first_group + "/" + SPACE.id));
+    const back = document.querySelector(".sidebar .back");
+    if (first_group) back?.setAttribute("href", landing(landingHash(first_group, SPACE)));
+    const parent = (window.SPACES || []).find((spc) => spc.id === SPACE.parent);
+    if (back && parent) back.textContent = `← ${shortName(parent)} areas`;
     document.getElementById("credits")?.replaceChildren(...creditsLine().childNodes);
 
     // Signature Species: the section supplies its own heading
@@ -24,12 +28,12 @@
             const block = el("div", "connections-block");
             const heading = el("h3", "connections-heading net-" + g.id);
             const link = el("a", null, "Native " + g.label);
-            link.href = landing(g.id + "/" + SPACE.id);
+            link.href = landing(landingHash(g.id, SPACE));
             heading.appendChild(link);
             block.append(heading, effortLine(SPACE, g.id));
             // With no records of the group here there is nothing to compare: the flag above says so
             if (spaceEffort(NETWORK_DATA, SPACE.id, g.id).obs > 0) {
-                block.appendChild(connectionsList(SPACE, all_spaces, g.id, (other) => landing(`${g.id}/${SPACE.id}~${other.id}`)));
+                block.appendChild(connectionsList(SPACE, all_spaces, g.id, (other) => landing(landingHash(g.id, SPACE, other))));
             }
             return block;
         });
@@ -68,5 +72,9 @@
         }
         frame.extend(shape.getBounds());
     });
+    // An area's mini map is framed by its parent's outline
+    if (SPACE.parent && boundaries[SPACE.parent]) {
+        frame.extend(L.geoJSON(boundaries[SPACE.parent], { style: { className: "space-frame" }, interactive: false }).addTo(map).getBounds());
+    }
     map.fitBounds(frame, { padding: [10, 10] });
 })();
