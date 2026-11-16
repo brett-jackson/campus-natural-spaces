@@ -510,7 +510,7 @@ const TRENDS_CACHE = {
         "icon_url": "https://static.inaturalist.org/attachments/users/icons/5416279/medium.jpg?1692889363",
         "login": "alj210",
         "observation_count": 53,
-        "species_count": 20
+        "species_count": 21
       }
     ],
     "species": [
@@ -534,5 +534,5 @@ const TRENDS_CACHE = {
       }
     ]
   },
-  "updated": "2026-11-14"
+  "updated": "2026-11-16"
 };
