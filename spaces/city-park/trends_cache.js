@@ -4,7 +4,7 @@ const TRENDS_CACHE = {
   "cumulative": true,
   "interval": "month",
   "latest": {
-    "observations": 1968,
+    "observations": 1971,
     "observers": 390,
     "species": 426
   },
@@ -1607,7 +1607,7 @@ const TRENDS_CACHE = {
       {
         "icon_url": "",
         "login": "edward_raynor",
-        "observation_count": 146,
+        "observation_count": 147,
         "species_count": 81
       },
       {
@@ -1621,7 +1621,7 @@ const TRENDS_CACHE = {
       {
         "icon_url": "",
         "login": "edward_raynor",
-        "observation_count": 146,
+        "observation_count": 147,
         "species_count": 81
       },
       {
@@ -1638,5 +1638,5 @@ const TRENDS_CACHE = {
       }
     ]
   },
-  "updated": "2026-11-18"
+  "updated": "2026-11-21"
 };
