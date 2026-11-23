@@ -4,9 +4,9 @@ const TRENDS_CACHE = {
   "cumulative": true,
   "interval": "month",
   "latest": {
-    "observations": 1960,
-    "observers": 216,
-    "species": 597
+    "observations": 1985,
+    "observers": 217,
+    "species": 599
   },
   "observations": {
     "2016-06": 1,
@@ -132,8 +132,8 @@ const TRENDS_CACHE = {
     "2026-06": 1607,
     "2026-07": 1675,
     "2026-08": 1863,
-    "2026-09": 1916,
-    "2026-10": 1956
+    "2026-09": 1917,
+    "2026-10": 1957
   },
   "observers": {
     "2016-06": 1,
@@ -387,15 +387,15 @@ const TRENDS_CACHE = {
     "2026-06": 533,
     "2026-07": 548,
     "2026-08": 585,
-    "2026-09": 589,
-    "2026-10": 596
+    "2026-09": 590,
+    "2026-10": 597
   },
   "top_observers": {
     "observations": [
       {
         "icon_url": "",
         "login": "shenoj",
-        "observation_count": 492,
+        "observation_count": 493,
         "species_count": 286
       },
       {
@@ -407,15 +407,15 @@ const TRENDS_CACHE = {
       {
         "icon_url": "https://static.inaturalist.org/attachments/users/icons/15304/medium.jpg?1532383708",
         "login": "schultztom",
-        "observation_count": 75,
-        "species_count": 62
+        "observation_count": 76,
+        "species_count": 63
       }
     ],
     "species": [
       {
         "icon_url": "",
         "login": "shenoj",
-        "observation_count": 492,
+        "observation_count": 493,
         "species_count": 286
       },
       {
@@ -427,10 +427,10 @@ const TRENDS_CACHE = {
       {
         "icon_url": "https://static.inaturalist.org/attachments/users/icons/15304/medium.jpg?1532383708",
         "login": "schultztom",
-        "observation_count": 75,
-        "species_count": 62
+        "observation_count": 76,
+        "species_count": 63
       }
     ]
   },
-  "updated": "2026-11-12"
+  "updated": "2026-11-23"
 };
