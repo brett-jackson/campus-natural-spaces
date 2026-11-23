@@ -10,9 +10,8 @@
     const landing = (hash) => "index.html#" + hash;
 
     // "← All natural spaces" returns to the map with this space selected
-    const first_group = NETWORK_DATA.groups[0]?.id;
     const back = document.querySelector(".sidebar .back");
-    if (first_group) back?.setAttribute("href", landing(landingHash(first_group, SPACE)));
+    back?.setAttribute("href", landing(landingHash("all", SPACE)));
     const parent = (window.SPACES || []).find((spc) => spc.id === SPACE.parent);
     if (back && parent) back.textContent = `← ${shortName(parent)} areas`;
     document.getElementById("credits")?.replaceChildren(...creditsLine().childNodes);
