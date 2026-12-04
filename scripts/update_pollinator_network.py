@@ -34,8 +34,8 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))  # for areas.py, even under python -I
-from areas import (API_V1, OPEN_COORDS, REFERENCE_PLACE, ROOT, area_for, exclusions, inat_get,  # noqa: E402
-                   is_excluded, is_hybrid, read_js_object, read_spaces, species_counts)
+from areas import (API_V1, OPEN_COORDS, REFERENCE_PLACE, ROOT, area_for, exclusions, in_local_polygon, inat_get,  # noqa: E402
+                   is_excluded, is_hybrid, local_polygon, read_js_object, read_spaces, species_counts)
 
 USER_AGENT = "campus-natural-spaces pollinator network (iNaturalist user: brettjackson)"
 INSECTA = 47158
@@ -146,7 +146,7 @@ def extract_field_taxa(obs, field_ids, field_names, required_ancestor):
     return list(found.items())
 
 
-def obs_in_space(obs, area, boxes):
+def obs_in_space(obs, area, boxes, poly=None):
     if boxes and is_excluded(obs, boxes):
         return False
     if "place_id" in area:
@@ -155,8 +155,9 @@ def obs_in_space(obs, area, boxes):
     if not coords or len(coords) < 2:
         return False
     lon, lat = coords[0], coords[1]
-    return (area["swlng"] <= lon <= area["nelng"] and
-            area["swlat"] <= lat <= area["nelat"])
+    if not (area["swlng"] <= lon <= area["nelng"] and area["swlat"] <= lat <= area["nelat"]):
+        return False
+    return in_local_polygon(obs, poly)
 
 
 def collect_local_taxa(spaces):
@@ -187,7 +188,7 @@ def colorado_introduced_plants():
 
 def main():
     spaces = read_spaces()
-    space_matchers = [(spc, area_for(spc)[0], exclusions(spc)) for spc in spaces]
+    space_matchers = [(spc, area_for(spc)[0], exclusions(spc), local_polygon(spc)) for spc in spaces]
     introduced = colorado_introduced_plants()
     local_taxa = collect_local_taxa(spaces)
     help_tasks = (read_js_object(ROOT / "js" / "help_tasks.js") or {}).get("by_space") or {}
@@ -228,8 +229,8 @@ def main():
         rec["co_obs"].add(oid)
         co_obs_global.add(oid)
 
-        for spc, area, boxes in space_matchers:
-            if obs_in_space(obs, area, boxes):
+        for spc, area, boxes, poly in space_matchers:
+            if obs_in_space(obs, area, boxes, poly):
                 rec["by_space"].setdefault(spc["id"], set()).add(oid)
                 space_counts[spc["id"]].add(oid)
                 if not spc.get("parent"):

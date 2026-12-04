@@ -15,7 +15,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))  # for areas.py, even under python -I
-from areas import API_V1, ROOT, box_params, exclusions, inat_get, read_spaces  # noqa: E402
+from areas import API_V1, ROOT, box_params, exclusions, inat_get, local_polygon, read_spaces  # noqa: E402
 
 USER_AGENT = "campus-natural-spaces boundaries (iNaturalist user: brettjackson)"
 OUT = ROOT / "js" / "boundaries.js"
@@ -50,7 +50,11 @@ def main():
     all_spaces = read_spaces()
     boundaries = {}
     for spc in all_spaces:
-        if spc.get("bbox"):
+        poly = local_polygon(spc)
+        if poly:
+            boundaries[spc["id"]] = {"type": poly["type"], "coordinates": rounded(poly["coordinates"])}
+            print(f"{spc['id']}: {poly['type']} from {spc['kml']}")
+        elif spc.get("bbox"):
             boundaries[spc["id"]] = box_geometry(spc)
             print(f"{spc['id']}: box with {len(boundaries[spc['id']]['coordinates']) - 1} excluded area(s)")
 

@@ -145,7 +145,7 @@ function spaceHeader(spc) {
     const actions = el("div", "panel-actions");
     actions.appendChild(explore);
     const n = areasOf(spc.id).length;
-    if (n > 0) actions.appendChild(areasButton(spc, `Zoom in to its ${n} areas`, "panel-areas"));
+    if (n > 0) actions.appendChild(areasButton(spc, `Zoom in to ${n} subspaces`, "panel-areas"));
     parts.push(actions);
     return parts;
 }
@@ -214,7 +214,7 @@ function groupView(groups) {
     const parts = [];
     if (parent) {
         // Inside a space: say whose areas these are, and how to get the whole space back
-        const whole = el("button", "panel-areas", `Whole ${shortName(parent)} →`);
+        const whole = el("button", "panel-areas", `Back to Full Network →`);
         whole.type = "button";
         whole.dataset.space = parent.id;
         whole.addEventListener("click", () => go({ groups, scope: null, space: parent.id }));
@@ -469,7 +469,7 @@ function makeMarker(spc) {
     if (n > 0) {
         a.classList.add("has-areas");
         const zoom = areasButton(spc, `${n} areas +`, "map-areas");
-        zoom.setAttribute("aria-label", `Zoom in to the ${n} areas of ${spc.title}`);
+        zoom.setAttribute("aria-label", `Zoom in to ${n} subspaces of ${spc.title}`);
         label.appendChild(zoom);
     }
     const wrap = el("div");

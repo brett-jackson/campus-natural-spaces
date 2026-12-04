@@ -14,6 +14,8 @@ window.SPACES = [
     "subtitle": "Fort Collins, Colorado",
     "place_id": 195191,
     "description": "",
+    "image": "spaces/csu-campus/csu-campus.jpg",
+    "thumb": "spaces/csu-campus/thumb.jpg",
     "location": [
       40.5745,
       -105.0845
@@ -34,6 +36,8 @@ window.SPACES = [
       ]
     ],
     "description": "",
+    "image": "spaces/environmental-learning-center/environmental-learning-center.jpg",
+    "thumb": "spaces/environmental-learning-center/thumb.jpg",
     "location": [
       40.559,
       -105.0141
@@ -43,60 +47,63 @@ window.SPACES = [
     "id": "red-fox-meadows",
     "title": "Red Fox Meadows Natural Area",
     "subtitle": "Fort Collins, Colorado",
+    "kml": "spaces/red-fox-meadows/boundary.kml",
     "bbox": [
       [
-        40.5673537,
-        -105.1040272
+        40.567349,
+        -105.104146
       ],
       [
-        40.5632849,
-        -105.1149852
+        40.563438,
+        -105.11498
       ]
     ],
     "description": "",
     "location": [
-      40.5653,
-      -105.1095
+      40.5654,
+      -105.1096
     ]
   },
   {
     "id": "fischer",
     "title": "Fischer Natural Area",
     "subtitle": "Fort Collins, Colorado",
+    "kml": "spaces/fischer/boundary.kml",
     "bbox": [
       [
-        40.5636065,
-        -105.099141
+        40.563595,
+        -105.098902
       ],
       [
-        40.5598176,
-        -105.1030109
+        40.560036,
+        -105.103115
       ]
     ],
     "description": "",
     "location": [
-      40.5617,
-      -105.1011
+      40.5618,
+      -105.101
     ]
   },
   {
     "id": "ross",
     "title": "Ross Natural Area",
     "subtitle": "Fort Collins, Colorado",
+    "kml": "spaces/ross/boundary.kml",
     "bbox": [
       [
-        40.5569762,
-        -105.1002049
+        40.557406,
+        -105.100951
       ],
       [
-        40.5529297,
-        -105.1077612
+        40.552892,
+        -105.1076
       ]
     ],
     "description": "",
     "location": [
-      40.555,
-      -105.104
+      40.5551,
+      -105.1043
     ]
   },
   {
@@ -143,57 +150,62 @@ window.SPACES = [
     "id": "mcmurry",
     "title": "McMurry Natural Area",
     "subtitle": "Fort Collins, Colorado",
+    "kml": "spaces/mcmurry/boundary.kml",
     "bbox": [
       [
-        40.6035968,
-        -105.0851427
+        40.603606,
+        -105.085273
       ],
       [
-        40.600186,
-        -105.0955354
+        40.599983,
+        -105.095532
       ]
     ],
     "description": "",
     "location": [
-      40.6019,
-      -105.0903
+      40.6018,
+      -105.0904
     ]
   },
   {
     "id": "kingfisher-point",
     "title": "Kingfisher Point Natural Area",
     "subtitle": "Fort Collins, Colorado",
+    "kml": "spaces/kingfisher-point/boundary.kml",
     "bbox": [
       [
-        40.5802096,
-        -105.0347405
+        40.580496,
+        -105.034656
       ],
       [
-        40.5702967,
-        -105.0533835
+        40.570304,
+        -105.053385
       ]
     ],
     "description": "",
     "location": [
-      40.5753,
-      -105.0441
+      40.5754,
+      -105.044
     ]
   },
   {
     "id": "riverbend-ponds",
     "title": "Riverbend Ponds Natural Area",
     "subtitle": "Fort Collins, Colorado",
+    "kml": "spaces/riverbend-ponds/boundary.kml",
     "bbox": [
       [
-        40.5781,
-        -105.0201
+        40.578121,
+        -105.020139
       ],
       [
-        40.5671,
-        -105.0351
+        40.567056,
+        -105.035012
       ]
     ],
     "description": "",
+    "image": "spaces/riverbend-ponds/riverbend-ponds.jpg",
+    "thumb": "spaces/riverbend-ponds/thumb.jpg",
     "location": [
       40.5726,
       -105.0276
@@ -203,17 +215,20 @@ window.SPACES = [
     "id": "pineridge",
     "title": "Pineridge Natural Area",
     "subtitle": "Fort Collins, Colorado",
+    "kml": "spaces/pineridge/boundary.kml",
     "bbox": [
       [
-        40.5568359,
-        -105.1263246
+        40.556832,
+        -105.12613
       ],
       [
-        40.530609,
-        -105.146332
+        40.530665,
+        -105.146461
       ]
     ],
     "description": "",
+    "image": "spaces/pineridge/pineridge.jpg",
+    "thumb": "spaces/pineridge/thumb.jpg",
     "location": [
       40.5437,
       -105.1363
@@ -223,23 +238,24 @@ window.SPACES = [
     "id": "maxwell",
     "title": "Maxwell Natural Area",
     "subtitle": "Fort Collins, Colorado",
+    "kml": "spaces/maxwell/boundary.kml",
     "bbox": [
       [
-        40.5741361,
-        -105.143427
+        40.579806,
+        -105.143424
       ],
       [
-        40.557528,
-        -105.153345
+        40.557529,
+        -105.157969
       ]
     ],
     "description": "",
     "location": [
-      40.5658,
-      -105.1484
+      40.5687,
+      -105.1507
     ]
   },
-  {"id": "csu-lagoon", "title": "The Lagoon", "subtitle": "CSU Main Campus", "parent": "csu-campus", "bbox": [[40.5766, -105.0873], [40.5742, -105.0852]], "description": "", "location": [40.5754, -105.0862]},
+  {"id": "csu-lagoon", "title": "The Lagoon", "subtitle": "CSU Main Campus", "parent": "csu-campus", "bbox": [[40.5766, -105.0873], [40.5742, -105.0852]], "description": "", "image": "spaces/csu-lagoon/csu-lagoon.jpg", "thumb": "spaces/csu-lagoon/thumb.jpg", "location": [40.5754, -105.0862]},
   {"id": "csu-central", "title": "Central Campus Grounds", "subtitle": "CSU Main Campus", "parent": "csu-campus", "bbox": [[40.5752, -105.0842], [40.5725, -105.0805]], "description": "", "location": [40.5738, -105.0824]},
   {"id": "csu-arboretum", "title": "CSU Arboretum", "subtitle": "CSU Main Campus", "parent": "csu-campus", "bbox": [[40.5712, -105.0935], [40.5685, -105.0905]], "description": "", "location": [40.5698, -105.0919]},
   {"id": "csu-academic-village", "title": "Academic Village", "subtitle": "CSU Main Campus", "parent": "csu-campus", "bbox": [[40.5728, -105.0918], [40.5713, -105.0893]], "description": "", "location": [40.572, -105.0906]},

@@ -41,7 +41,8 @@ from datetime import date
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))  # for areas.py, even under python -I
-from areas import API_V1, ROOT, all_observations, area_for, exclusions, inat_get, read_js_object, read_json, read_spaces, species_counts  # noqa: E402
+from areas import (API_V1, ROOT, all_observations, area_for, inat_get, needs_observation_filter,  # noqa: E402
+                   read_js_object, read_json, read_spaces, species_counts)
 
 USER_AGENT = "campus-natural-spaces GBIF records (iNaturalist user: brettjackson)"
 API = "https://api.gbif.org/v1/"
@@ -49,6 +50,9 @@ CACHE_DIR = ROOT / ".cache" / "gbif"
 CACHE_MINUTES = 30
 MIN_INTERVAL = 0.5  # GBIF has no fixed limit for light use; stay polite anyway
 FACET_LIMIT = 2000  # more than any space's species or years
+# GBIF fails request URLs over about 4,000 characters (400; 503 "VCL failed" when far longer), so
+# finer outlines are simplified until the URL-encoded WKT fits this, leaving room for the other parameters
+MAX_WKT = 3200
 TAXA = [  # in display order; taxon_key is GBIF's backbone key, inat_taxon_id iNaturalist's id
     {"id": "birds", "label": "Birds", "singular": "Bird", "taxon_key": 212, "inat_taxon_id": 3},  # Aves
 ]
@@ -102,11 +106,48 @@ def ring_wkt(ring, counterclockwise):
     return "(" + ",".join(f"{round(x, 6)} {round(y, 6)}" for x, y in ring) + ")"
 
 
+def simplified(ring, tolerance):
+    """A closed ring with Douglas-Peucker: drops points within `tolerance` degrees of the line
+    between the points kept on either side. Split at the point farthest from the start, so
+    both halves have distinct ends."""
+    def off_line(p, a, b):
+        (x, y), (x1, y1), (x2, y2) = p, a, b
+        dx, dy = x2 - x1, y2 - y1
+        if dx == dy == 0:
+            return ((x - x1) ** 2 + (y - y1) ** 2) ** 0.5
+        return abs(dy * x - dx * y + x2 * y1 - y2 * x1) / (dx * dx + dy * dy) ** 0.5
+
+    pts = ring[:-1]
+    far = max(range(len(pts)), key=lambda i: (pts[i][0] - pts[0][0]) ** 2 + (pts[i][1] - pts[0][1]) ** 2)
+    keep = {0, far}
+    stack = [(0, far), (far, len(pts))]  # index len(pts) is the start again, closing the ring
+    at = lambda i: pts[i % len(pts)]
+    while stack:
+        lo, hi = stack.pop()
+        if hi - lo < 2:
+            continue
+        i = max(range(lo + 1, hi), key=lambda k: off_line(at(k), at(lo), at(hi)))
+        if off_line(at(i), at(lo), at(hi)) > tolerance:
+            keep.add(i)
+            stack += [(lo, i), (i, hi)]
+    out = [pts[i] for i in sorted(keep)]
+    return out + [out[0]]
+
+
 def geojson_wkt(geometry):
+    """A place outline as WKT, simplified until it fits in MAX_WKT characters once URL-encoded."""
     polygons = geometry["coordinates"] if geometry["type"] == "MultiPolygon" else [geometry["coordinates"]]
-    return "MULTIPOLYGON(" + ",".join(
-        "(" + ",".join(ring_wkt(ring, i == 0) for i, ring in enumerate(polygon)) + ")" for polygon in polygons
-    ) + ")"
+    tolerance = 0.0
+    while True:
+        rings = [[simplified(r, tolerance) if tolerance else r for r in polygon] for polygon in polygons]
+        # a ring needs 3 corners; a part whose outer ring collapses is dropped with its holes
+        rings = [[r for r in polygon if len(r) >= 4] for polygon in rings if len(polygon[0]) >= 4]
+        wkt = "MULTIPOLYGON(" + ",".join(
+            "(" + ",".join(ring_wkt(ring, i == 0) for i, ring in enumerate(polygon)) + ")" for polygon in rings
+        ) + ")"
+        if len(urllib.parse.quote_plus(wkt)) <= MAX_WKT:
+            return wkt
+        tolerance = tolerance * 2 or 0.000002  # about 0.2 m to start
 
 
 def box_wkt(corners):
@@ -118,10 +159,10 @@ def box_wkt(corners):
 
 def space_shapes(space, boundaries):
     """(WKT of the space's area, [WKT of each box to subtract]), or None if it has no shape yet."""
-    if space.get("bbox"):
-        area = box_wkt(space["bbox"])
-    elif space["id"] in boundaries:
+    if space["id"] in boundaries and (space.get("kml") or not space.get("bbox")):
         area = geojson_wkt(boundaries[space["id"]])
+    elif space.get("bbox"):
+        area = box_wkt(space["bbox"])
     else:
         return None
     return area, [box_wkt(b) for b in space.get("exclude") or []]
@@ -215,7 +256,7 @@ def inat_counts(space, taxon):
     """iNaturalist species id -> observations of it in the space, for one taxon: any quality
     grade and license, straight from iNaturalist (shared with the other scripts' request cache)."""
     area, _ = area_for(space)
-    if exclusions(space):  # count observation by observation, so the excluded boxes drop out
+    if needs_observation_filter(space):  # count observation by observation for excluded boxes or local KML polygons
         taxa = [o["taxon"] for o in all_observations(space, USER_AGENT, area) if o.get("taxon")]
         weighted = [(t, 1) for t in taxa]
     else:

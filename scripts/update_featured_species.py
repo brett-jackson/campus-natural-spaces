@@ -33,7 +33,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))  # for areas.py, even under python -I
 from areas import (ROOT, API_V1, all_observations, area_for, exclusions, inat_get, introduced_species,  # noqa: E402
-                   is_hybrid, levels, read_json, read_spaces, species_counts)
+                   is_hybrid, levels, local_polygon, needs_observation_filter, read_json, read_spaces, species_counts)
 
 USER_AGENT = "campus-natural-spaces featured species (iNaturalist user: brettjackson)"
 TOP_N = 10
@@ -123,9 +123,12 @@ def main():
     ebird_total = {} # space -> eBird records counted there
     for spc in spaces:
         area, label = area_for(spc)
-        if exclusions(spc):
+        if needs_observation_filter(spc):
             counts, research[spc["id"]] = counts_from_observations(spc, area)
-            label += f", minus {len(exclusions(spc))} excluded area(s)"
+            if local_polygon(spc):
+                label = spc["kml"]
+            if exclusions(spc):
+                label += f", minus {len(exclusions(spc))} excluded area(s)"
         else:
             counts = species_counts(area, USER_AGENT)
             research[spc["id"]] = {t: v[0] for t, v in species_counts({**area, "quality_grade": "research"}, USER_AGENT).items()}

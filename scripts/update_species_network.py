@@ -35,8 +35,8 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))  # for areas.py, even under python -I
-from areas import (ROOT, all_observations, area_for, count_observations, exclusions, inat_get,  # noqa: E402
-                   introduced_species, is_hybrid, levels, read_json, read_spaces, species_counts)
+from areas import (ROOT, all_observations, area_for, count_observations, inat_get,  # noqa: E402
+                   introduced_species, is_hybrid, levels, needs_observation_filter, read_json, read_spaces, species_counts)
 
 USER_AGENT = "campus-natural-spaces species network (iNaturalist user: brettjackson)"
 GROUPS = [  # in display order: birds first
@@ -123,7 +123,7 @@ def main():
     records = {}          # group -> space -> species id -> records of it (for the equal-effort numbers)
     for spc in spaces:
         area, _ = area_for(spc)
-        if exclusions(spc):
+        if needs_observation_filter(spc):
             observed = [o["taxon"] for o in all_observations(spc, USER_AGENT, area) if o.get("taxon")]
             seen = {}
             for t in observed:

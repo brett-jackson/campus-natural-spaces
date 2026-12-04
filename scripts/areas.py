@@ -16,6 +16,7 @@ import re
 import time
 import urllib.parse
 import urllib.request
+import xml.etree.ElementTree as ET
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -120,6 +121,109 @@ def area_key(space):
     return json.dumps({"area": area_params(space), "exclude": exclusions(space)}, separators=(",", ":"))
 
 
+_polygon_cache = {}
+
+
+def load_kml_geometry(path):
+    """Parse a KML file's <Polygon> elements into a GeoJSON Polygon or MultiPolygon."""
+    key = str(path)
+    if key in _polygon_cache:
+        return _polygon_cache[key]
+    root = ET.parse(path).getroot()
+    ns = {"k": root.tag.split("}")[0].strip("{")} if "}" in root.tag else {}
+
+    def parse_ring(txt):
+        pts = []
+        for tok in (txt or "").strip().split():
+            parts = tok.split(",")
+            if len(parts) >= 2:
+                pts.append([float(parts[0]), float(parts[1])])
+        if pts and pts[0] != pts[-1]:
+            pts.append(pts[0])
+        return pts
+
+    polys = []
+    poly_els = root.findall(".//k:Polygon", ns) if ns else root.findall(".//Polygon")
+    for poly in poly_els:
+        rings = []
+        ob = poly.find(".//k:outerBoundaryIs//k:coordinates", ns) if ns else poly.find(".//outerBoundaryIs//coordinates")
+        if ob is not None and ob.text:
+            r = parse_ring(ob.text)
+            if len(r) >= 4:
+                rings.append(r)
+        ib_els = poly.findall(".//k:innerBoundaryIs//k:coordinates", ns) if ns else poly.findall(".//innerBoundaryIs//coordinates")
+        for ib in ib_els:
+            if ib.text:
+                r = parse_ring(ib.text)
+                if len(r) >= 4:
+                    rings.append(r)
+        if rings:
+            polys.append(rings)
+
+    # Drop redundant shells nested inside another shell's interior (invalid OGC MultiPolygon)
+    if len(polys) > 1:
+        kept = []
+        for i, p in enumerate(polys):
+            outer = p[0]
+            cx = sum(pt[0] for pt in outer[:-1]) / max(1, len(outer) - 1)
+            cy = sum(pt[1] for pt in outer[:-1]) / max(1, len(outer) - 1)
+            nested = any(
+                j != i and _pt_in_ring(cx, cy, q[0]) and not any(_pt_in_ring(cx, cy, h) for h in q[1:])
+                for j, q in enumerate(polys)
+            )
+            if not nested:
+                kept.append(p)
+        polys = kept
+
+    if not polys:
+        geom = None
+    elif len(polys) == 1:
+        geom = {"type": "Polygon", "coordinates": polys[0]}
+    else:
+        geom = {"type": "MultiPolygon", "coordinates": polys}
+    _polygon_cache[key] = geom
+    return geom
+
+
+def local_polygon(space):
+    """GeoJSON polygon from a space's local `kml` file when no iNaturalist `place_id` is set."""
+    kml = space.get("kml")
+    if not kml or space.get("place_id"):
+        return None
+    p = ROOT / kml
+    return load_kml_geometry(p) if p.exists() else None
+
+
+def _pt_in_ring(lng, lat, ring):
+    inside = False
+    n = len(ring)
+    j = n - 1
+    for i in range(n):
+        xi, yi = ring[i][0], ring[i][1]
+        xj, yj = ring[j][0], ring[j][1]
+        if ((yi > lat) != (yj > lat)) and (lng < (xj - xi) * (lat - yi) / (yj - yi) + xi):
+            inside = not inside
+        j = i
+    return inside
+
+
+def point_in_geometry(lng, lat, geom):
+    """True when (lng, lat) falls inside a GeoJSON Polygon or MultiPolygon (respecting holes)."""
+    if not geom:
+        return True
+    polys = [geom["coordinates"]] if geom["type"] == "Polygon" else geom["coordinates"]
+    for rings in polys:
+        if rings and _pt_in_ring(lng, lat, rings[0]):
+            if not any(_pt_in_ring(lng, lat, hole) for hole in rings[1:]):
+                return True
+    return False
+
+
+def needs_observation_filter(space):
+    """True when iNaturalist summary endpoints aren't exact (excluded boxes or local KML polygon)."""
+    return bool(exclusions(space)) or local_polygon(space) is not None
+
+
 def is_excluded(obs, boxes):
     coords = (obs.get("geojson") or {}).get("coordinates")
     if not coords or not boxes:
@@ -128,20 +232,30 @@ def is_excluded(obs, boxes):
     return any(b["swlat"] <= lat <= b["nelat"] and b["swlng"] <= lng <= b["nelng"] for b in boxes)
 
 
+def in_local_polygon(obs, poly):
+    if not poly:
+        return True
+    coords = (obs.get("geojson") or {}).get("coordinates")
+    if not coords or len(coords) < 2:
+        return False
+    return point_in_geometry(coords[0], coords[1], poly)
+
+
 def all_observations(space, user_agent, area=None):
-    """Every verifiable observation in the space's area (or `area`), minus its excluded boxes."""
+    """Every verifiable observation in the space's area (or `area`), minus excluded boxes and outside local KML."""
     fields = (
         "(id:!t,observed_on:!t,geojson:!t,quality_grade:!t,user:(login:!t,icon_url:!t),"
         "taxon:(id:!t,name:!t,rank:!t,rank_level:!t,ancestor_ids:!t,preferred_common_name:!t,default_photo:(square_url:!t,attribution:!t)))"
     )
     boxes = exclusions(space)
+    poly = local_polygon(space)
     kept, page = [], 1
     while True:
         data = inat_get(API_V2 + "observations", user_agent, {
             **(area or area_params(space)), **OPEN_COORDS, "verifiable": "true", "order_by": "id", "order": "asc",
             "per_page": OBS_PER_PAGE, "page": page, "fields": fields,
         })
-        kept += [obs for obs in data["results"] if not is_excluded(obs, boxes)]
+        kept += [obs for obs in data["results"] if not is_excluded(obs, boxes) and in_local_polygon(obs, poly)]
         if len(data["results"]) < OBS_PER_PAGE or page * OBS_PER_PAGE >= data["total_results"]:
             return kept
         page += 1

@@ -18,7 +18,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 1,
     "spaces": 1,
-    "score": 0.132923
+    "score": 0.127929
    },
    {
     "taxon_id": 77596,
@@ -31,33 +31,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 6,
     "spaces": 3,
-    "score": 0.13
-   },
-   {
-    "taxon_id": 169454,
-    "name": "Symphyotrichum ciliatum",
-    "common_name": "rayless annual aster",
-    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/12339730/square.jpg",
-    "attribution": "(c) Sean Blaney, some rights reserved (CC BY-NC), uploaded by Sean Blaney",
-    "count": 88,
-    "ebird_count": 0,
-    "ebird_only": false,
-    "research_grade": 54,
-    "spaces": 4,
-    "score": 0.076568
-   },
-   {
-    "taxon_id": 322972,
-    "name": "Pachypsylla celtidismamma",
-    "common_name": "Hackberry Nipplegall Psyllid",
-    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/51115926/square.jpeg",
-    "attribution": "(c) Douglas Goldman, some rights reserved (CC BY-SA), uploaded by Douglas Goldman",
-    "count": 118,
-    "ebird_count": 0,
-    "ebird_only": false,
-    "research_grade": 112,
-    "spaces": 5,
-    "score": 0.065839
+    "score": 0.124678
    },
    {
     "taxon_id": 67771,
@@ -69,8 +43,60 @@ window.FEATURED_SPECIES = {
     "ebird_count": 0,
     "ebird_only": false,
     "research_grade": 70,
-    "spaces": 6,
-    "score": 0.02948
+    "spaces": 2,
+    "score": 0.110467
+   },
+   {
+    "taxon_id": 169454,
+    "name": "Symphyotrichum ciliatum",
+    "common_name": "rayless annual aster",
+    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/12339730/square.jpg",
+    "attribution": "(c) Sean Blaney, some rights reserved (CC BY-NC), uploaded by Sean Blaney",
+    "count": 88,
+    "ebird_count": 0,
+    "ebird_only": false,
+    "research_grade": 54,
+    "spaces": 3,
+    "score": 0.098374
+   },
+   {
+    "taxon_id": 322972,
+    "name": "Pachypsylla celtidismamma",
+    "common_name": "Hackberry Nipplegall Psyllid",
+    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/51115926/square.jpeg",
+    "attribution": "(c) Douglas Goldman, some rights reserved (CC BY-SA), uploaded by Douglas Goldman",
+    "count": 118,
+    "ebird_count": 0,
+    "ebird_only": false,
+    "research_grade": 112,
+    "spaces": 4,
+    "score": 0.081758
+   },
+   {
+    "taxon_id": 261351,
+    "name": "Chlorochroa ligata",
+    "common_name": "Conchuela Bug",
+    "photo": "https://static.inaturalist.org/photos/558995/square.jpg",
+    "attribution": "(c) J. N. Stuart, all rights reserved, uploaded by J. N. Stuart",
+    "count": 36,
+    "ebird_count": 0,
+    "ebird_only": false,
+    "research_grade": 13,
+    "spaces": 3,
+    "score": 0.032452
+   },
+   {
+    "taxon_id": 84752,
+    "name": "Microcentrum rhombifolium",
+    "common_name": "Greater Anglewing",
+    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/206344/square.JPG",
+    "attribution": "(c) 106584015630019574849, some rights reserved (CC BY-NC-SA), uploaded by 106584015630019574849",
+    "count": 44,
+    "ebird_count": 0,
+    "ebird_only": false,
+    "research_grade": 42,
+    "spaces": 4,
+    "score": 0.030698
    },
    {
     "taxon_id": 127669,
@@ -83,7 +109,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 16,
     "spaces": 1,
-    "score": 0.029276
+    "score": 0.027851
    },
    {
     "taxon_id": 46020,
@@ -96,49 +122,36 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 353,
     "spaces": 10,
-    "score": 0.026967
+    "score": 0.027131
    },
    {
-    "taxon_id": 261351,
-    "name": "Chlorochroa ligata",
-    "common_name": "Conchuela Bug",
-    "photo": "https://static.inaturalist.org/photos/558995/square.jpg",
-    "attribution": "(c) J. N. Stuart, all rights reserved, uploaded by J. N. Stuart",
-    "count": 36,
+    "taxon_id": 63518,
+    "name": "Melanoplus differentialis",
+    "common_name": "Differential Grasshopper",
+    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/478660/square.jpg",
+    "attribution": "(c) Victor W Fazio III, some rights reserved (CC BY-NC-ND), uploaded by Victor W Fazio III",
+    "count": 33,
     "ebird_count": 0,
     "ebird_only": false,
-    "research_grade": 13,
+    "research_grade": 29,
     "spaces": 4,
-    "score": 0.023606
-   },
-   {
-    "taxon_id": 121968,
-    "name": "Andropogon gerardi",
-    "common_name": "big bluestem",
-    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/49663357/square.jpg",
-    "attribution": "(c) Kingsbrae Garden, some rights reserved (CC BY-NC-SA)",
-    "count": 53,
-    "ebird_count": 0,
-    "ebird_only": false,
-    "research_grade": 53,
-    "spaces": 6,
-    "score": 0.01879
-   },
-   {
-    "taxon_id": 116377,
-    "name": "Quercus gambelii",
-    "common_name": "Gambel Oak",
-    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/222915526/square.jpeg",
-    "attribution": "(c) Eric Cleveland, some rights reserved (CC BY-NC), uploaded by Eric Cleveland",
-    "count": 16,
-    "ebird_count": 0,
-    "ebird_only": false,
-    "research_grade": 15,
-    "spaces": 2,
-    "score": 0.015608
+    "score": 0.018634
    }
   ],
   "environmental-learning-center": [
+   {
+    "taxon_id": 78664,
+    "name": "Polanisia dodecandra",
+    "common_name": "redwhisker clammyweed",
+    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/350716/square.jpg",
+    "attribution": "no rights reserved",
+    "count": 19,
+    "ebird_count": 0,
+    "ebird_only": false,
+    "research_grade": 19,
+    "spaces": 1,
+    "score": 0.048121
+   },
    {
     "taxon_id": 76655,
     "name": "Dieteria canescens",
@@ -150,7 +163,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 3,
     "spaces": 3,
-    "score": 0.03908
+    "score": 0.037083
    },
    {
     "taxon_id": 82425,
@@ -163,20 +176,20 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 20,
     "spaces": 2,
-    "score": 0.032835
+    "score": 0.03132
    },
    {
-    "taxon_id": 78664,
-    "name": "Polanisia dodecandra",
-    "common_name": "redwhisker clammyweed",
-    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/350716/square.jpg",
-    "attribution": "no rights reserved",
-    "count": 19,
+    "taxon_id": 29044,
+    "name": "Pituophis catenifer",
+    "common_name": "Gopher Snake",
+    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/389786008/square.jpeg",
+    "attribution": "(c) Yinan Li, some rights reserved (CC BY-NC), uploaded by Yinan Li",
+    "count": 35,
     "ebird_count": 0,
     "ebird_only": false,
-    "research_grade": 19,
-    "spaces": 2,
-    "score": 0.030799
+    "research_grade": 35,
+    "spaces": 3,
+    "score": 0.029836
    },
    {
     "taxon_id": 42223,
@@ -189,7 +202,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 109,
     "spaces": 7,
-    "score": 0.028241
+    "score": 0.026274
    },
    {
     "taxon_id": 362134,
@@ -202,7 +215,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 11,
     "spaces": 1,
-    "score": 0.025634
+    "score": 0.024479
    },
    {
     "taxon_id": 79054,
@@ -215,20 +228,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 27,
     "spaces": 4,
-    "score": 0.022192
-   },
-   {
-    "taxon_id": 10470,
-    "name": "Xanthocephalus xanthocephalus",
-    "common_name": "Yellow-headed Blackbird",
-    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/252481813/square.jpg",
-    "attribution": "(c) jim22lawrence, some rights reserved (CC BY-NC)",
-    "count": 949,
-    "ebird_count": 919,
-    "ebird_only": false,
-    "research_grade": 30,
-    "spaces": 8,
-    "score": 0.011146
+    "score": 0.021554
    },
    {
     "taxon_id": 906,
@@ -241,152 +241,61 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 68,
     "spaces": 9,
-    "score": 0.008299
+    "score": 0.011704
    },
    {
-    "taxon_id": 5206,
-    "name": "Buteo lineatus",
-    "common_name": "Red-shouldered Hawk",
-    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/185927970/square.jpg",
-    "attribution": "(c) spinomaly, some rights reserved (CC BY-NC)",
-    "count": 7,
+    "taxon_id": 29305,
+    "name": "Nerodia sipedon",
+    "common_name": "Common Watersnake",
+    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/222925393/square.jpg",
+    "attribution": "(c) geomamba, some rights reserved (CC BY-NC)",
+    "count": 6,
     "ebird_count": 0,
     "ebird_only": false,
     "research_grade": 6,
-    "spaces": 3,
-    "score": 0.008109
+    "spaces": 1,
+    "score": 0.011308
    },
    {
-    "taxon_id": 336035,
-    "name": "Aceria fraxiniflora",
-    "common_name": "Ash Flower Gall Mite",
-    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/143964929/square.jpg",
-    "attribution": "(c) L\u00e9o-Guy de Repentigny, some rights reserved (CC BY-NC), uploaded by L\u00e9o-Guy de Repentigny",
-    "count": 4,
-    "ebird_count": 0,
+    "taxon_id": 10470,
+    "name": "Xanthocephalus xanthocephalus",
+    "common_name": "Yellow-headed Blackbird",
+    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/252481813/square.jpg",
+    "attribution": "(c) jim22lawrence, some rights reserved (CC BY-NC)",
+    "count": 949,
+    "ebird_count": 919,
     "ebird_only": false,
-    "research_grade": 0,
-    "spaces": 1,
-    "score": 0.007049
+    "research_grade": 30,
+    "spaces": 8,
+    "score": 0.010631
    }
   ],
   "red-fox-meadows": [
-   {
-    "taxon_id": 9083,
-    "name": "Cardinalis cardinalis",
-    "common_name": "Northern Cardinal",
-    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/189434971/square.jpg",
-    "attribution": "(c) Laura Keene, some rights reserved (CC BY-NC), uploaded by Laura Keene",
-    "count": 179,
-    "ebird_count": 178,
-    "ebird_only": false,
-    "research_grade": 1,
-    "spaces": 2,
-    "score": 0.077094
-   },
    {
     "taxon_id": 75598,
     "name": "Artemisia tridentata",
     "common_name": "Big Sagebrush",
     "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/63823446/square.jpg",
     "attribution": "(c) brak, some rights reserved (CC BY-NC)",
-    "count": 6,
-    "ebird_count": 0,
-    "ebird_only": false,
-    "research_grade": 3,
-    "spaces": 1,
-    "score": 0.043149
-   },
-   {
-    "taxon_id": 133631,
-    "name": "Polites peckius",
-    "common_name": "Peck's Skipper",
-    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/223353278/square.jpeg",
-    "attribution": "(c) W. John Powell, some rights reserved (CC BY-NC), uploaded by W. John Powell",
-    "count": 11,
-    "ebird_count": 0,
-    "ebird_only": false,
-    "research_grade": 7,
-    "spaces": 3,
-    "score": 0.036743
-   },
-   {
-    "taxon_id": 130983,
-    "name": "Pyganodon grandis",
-    "common_name": "Giant Floater",
-    "photo": "https://static.inaturalist.org/photos/10298635/square.jpeg",
-    "attribution": "(c) jeffrey jenkerson, all rights reserved, uploaded by jeffrey jenkerson",
     "count": 5,
     "ebird_count": 0,
     "ebird_only": false,
-    "research_grade": 5,
+    "research_grade": 2,
     "spaces": 1,
-    "score": 0.03455
+    "score": 0.071805
    },
    {
-    "taxon_id": 56240,
-    "name": "Argia vivida",
-    "common_name": "Vivid Dancer",
-    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/92558179/square.jpg",
-    "attribution": "(c) Paul G. Johnson, some rights reserved (CC BY-NC-SA), uploaded by Paul G. Johnson",
-    "count": 7,
-    "ebird_count": 0,
-    "ebird_only": false,
-    "research_grade": 3,
-    "spaces": 3,
-    "score": 0.019312
-   },
-   {
-    "taxon_id": 28378,
-    "name": "Thamnophis radix",
-    "common_name": "Plains Garter Snake",
-    "photo": "https://static.inaturalist.org/photos/412612177/square.jpg",
-    "attribution": "(c) Benjamin Genter, all rights reserved",
-    "count": 16,
-    "ebird_count": 0,
-    "ebird_only": false,
-    "research_grade": 16,
-    "spaces": 6,
-    "score": 0.015899
-   },
-   {
-    "taxon_id": 148090,
-    "name": "Pelegrina galathea",
-    "common_name": "Peppered Jumping Spider",
-    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/412844/square.jpg",
-    "attribution": "Kaldari, no known copyright restrictions (public domain)",
-    "count": 4,
-    "ebird_count": 0,
+    "taxon_id": 9083,
+    "name": "Cardinalis cardinalis",
+    "common_name": "Northern Cardinal",
+    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/189434971/square.jpg",
+    "attribution": "(c) Laura Keene, some rights reserved (CC BY-NC), uploaded by Laura Keene",
+    "count": 109,
+    "ebird_count": 108,
     "ebird_only": false,
     "research_grade": 1,
     "spaces": 2,
-    "score": 0.015851
-   },
-   {
-    "taxon_id": 113526,
-    "name": "Sympetrum semicinctum",
-    "common_name": "Band-winged Meadowhawk",
-    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/74019/square.jpg",
-    "attribution": "(c) J. N. Stuart, some rights reserved (CC BY-NC-ND)",
-    "count": 19,
-    "ebird_count": 0,
-    "ebird_only": false,
-    "research_grade": 19,
-    "spaces": 7,
-    "score": 0.012899
-   },
-   {
-    "taxon_id": 42069,
-    "name": "Vulpes vulpes",
-    "common_name": "Red Fox",
-    "photo": "https://static.inaturalist.org/photos/265916780/square.jpg",
-    "attribution": "(c) Pierre Noel, all rights reserved, uploaded by Pierre Noel",
-    "count": 5,
-    "ebird_count": 0,
-    "ebird_only": false,
-    "research_grade": 5,
-    "spaces": 3,
-    "score": 0.012346
+    "score": 0.053751
    },
    {
     "taxon_id": 77359,
@@ -399,7 +308,98 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 0,
     "spaces": 4,
-    "score": 0.011539
+    "score": 0.026843
+   },
+   {
+    "taxon_id": 28378,
+    "name": "Thamnophis radix",
+    "common_name": "Plains Garter Snake",
+    "photo": "https://static.inaturalist.org/photos/412612177/square.jpg",
+    "attribution": "(c) Benjamin Genter, all rights reserved",
+    "count": 8,
+    "ebird_count": 0,
+    "ebird_only": false,
+    "research_grade": 8,
+    "spaces": 4,
+    "score": 0.024452
+   },
+   {
+    "taxon_id": 104429,
+    "name": "Lestes dryas",
+    "common_name": "Emerald Spreadwing",
+    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/8867553/square.jpg",
+    "attribution": "(c) BJ Stacey, some rights reserved (CC BY-NC), uploaded by BJ Stacey",
+    "count": 2,
+    "ebird_count": 0,
+    "ebird_only": false,
+    "research_grade": 1,
+    "spaces": 1,
+    "score": 0.023421
+   },
+   {
+    "taxon_id": 130983,
+    "name": "Pyganodon grandis",
+    "common_name": "Giant Floater",
+    "photo": "https://static.inaturalist.org/photos/10298635/square.jpeg",
+    "attribution": "(c) jeffrey jenkerson, all rights reserved, uploaded by jeffrey jenkerson",
+    "count": 2,
+    "ebird_count": 0,
+    "ebird_only": false,
+    "research_grade": 2,
+    "spaces": 1,
+    "score": 0.023421
+   },
+   {
+    "taxon_id": 113516,
+    "name": "Sympetrum madidum",
+    "common_name": "Red-veined Meadowhawk",
+    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/8975095/square.jpg",
+    "attribution": "(c) Paul G. Johnson, some rights reserved (CC BY-NC-SA), uploaded by Paul G. Johnson",
+    "count": 2,
+    "ebird_count": 0,
+    "ebird_only": false,
+    "research_grade": 2,
+    "spaces": 1,
+    "score": 0.023421
+   },
+   {
+    "taxon_id": 1360278,
+    "name": "Tharsalea dione",
+    "common_name": "Gray Copper",
+    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/619143666/square.jpg",
+    "attribution": "(c) Steve Ansell, some rights reserved (CC BY-NC), uploaded by Steve Ansell",
+    "count": 2,
+    "ebird_count": 0,
+    "ebird_only": false,
+    "research_grade": 2,
+    "spaces": 1,
+    "score": 0.023421
+   },
+   {
+    "taxon_id": 57730,
+    "name": "Iris missouriensis",
+    "common_name": "western blue flag",
+    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/1899110/square.jpg",
+    "attribution": "(c) stellaginella, some rights reserved (CC BY-NC), uploaded by stellaginella",
+    "count": 7,
+    "ebird_count": 0,
+    "ebird_only": false,
+    "research_grade": 7,
+    "spaces": 4,
+    "score": 0.021096
+   },
+   {
+    "taxon_id": 113526,
+    "name": "Sympetrum semicinctum",
+    "common_name": "Band-winged Meadowhawk",
+    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/74019/square.jpg",
+    "attribution": "(c) J. N. Stuart, some rights reserved (CC BY-NC-ND)",
+    "count": 14,
+    "ebird_count": 0,
+    "ebird_only": false,
+    "research_grade": 14,
+    "spaces": 7,
+    "score": 0.019821
    }
   ],
   "fischer": [
@@ -414,46 +414,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 3,
     "spaces": 4,
-    "score": 0.276587
-   },
-   {
-    "taxon_id": 733212,
-    "name": "Eleodes nigrina",
-    "common_name": "",
-    "photo": "https://static.inaturalist.org/photos/20226025/square.jpg",
-    "attribution": "(c) Alice Abela, all rights reserved",
-    "count": 1,
-    "ebird_count": 0,
-    "ebird_only": false,
-    "research_grade": 1,
-    "spaces": 4,
-    "score": 0.110013
-   },
-   {
-    "taxon_id": 83065,
-    "name": "Rosa arkansana",
-    "common_name": "prairie rose",
-    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/394782260/square.jpg",
-    "attribution": "(c) pipen3107, some rights reserved (CC BY-NC)",
-    "count": 3,
-    "ebird_count": 0,
-    "ebird_only": false,
-    "research_grade": 0,
-    "spaces": 8,
-    "score": 0.108194
-   },
-   {
-    "taxon_id": 28378,
-    "name": "Thamnophis radix",
-    "common_name": "Plains Garter Snake",
-    "photo": "https://static.inaturalist.org/photos/412612177/square.jpg",
-    "attribution": "(c) Benjamin Genter, all rights reserved",
-    "count": 2,
-    "ebird_count": 0,
-    "ebird_only": false,
-    "research_grade": 2,
-    "spaces": 6,
-    "score": 0.092846
+    "score": 0.432131
    },
    {
     "taxon_id": 53034,
@@ -465,8 +426,8 @@ window.FEATURED_SPECIES = {
     "ebird_count": 0,
     "ebird_only": false,
     "research_grade": 1,
-    "spaces": 5,
-    "score": 0.07787
+    "spaces": 4,
+    "score": 0.155926
    },
    {
     "taxon_id": 326155,
@@ -478,8 +439,21 @@ window.FEATURED_SPECIES = {
     "ebird_count": 0,
     "ebird_only": false,
     "research_grade": 1,
-    "spaces": 6,
-    "score": 0.051087
+    "spaces": 5,
+    "score": 0.106407
+   },
+   {
+    "taxon_id": 28378,
+    "name": "Thamnophis radix",
+    "common_name": "Plains Garter Snake",
+    "photo": "https://static.inaturalist.org/photos/412612177/square.jpg",
+    "attribution": "(c) Benjamin Genter, all rights reserved",
+    "count": 1,
+    "ebird_count": 0,
+    "ebird_only": false,
+    "research_grade": 1,
+    "spaces": 4,
+    "score": 0.10615
    },
    {
     "taxon_id": 78241,
@@ -491,21 +465,8 @@ window.FEATURED_SPECIES = {
     "ebird_count": 0,
     "ebird_only": false,
     "research_grade": 1,
-    "spaces": 6,
-    "score": 0.050193
-   },
-   {
-    "taxon_id": 5196,
-    "name": "Buteo swainsoni",
-    "common_name": "Swainson's Hawk",
-    "photo": "https://static.inaturalist.org/photos/13820186/square.jpg",
-    "attribution": "(c) Gordon Dietzman, all rights reserved, uploaded by Gordon Dietzman",
-    "count": 9,
-    "ebird_count": 6,
-    "ebird_only": false,
-    "research_grade": 3,
-    "spaces": 11,
-    "score": 0.026594
+    "spaces": 5,
+    "score": 0.104346
    },
    {
     "taxon_id": 48618,
@@ -518,23 +479,75 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 1,
     "spaces": 8,
-    "score": 0.022136
+    "score": 0.037218
    },
    {
-    "taxon_id": 59194,
-    "name": "Ochlodes sylvanoides",
-    "common_name": "Woodland Skipper",
-    "photo": "https://static.inaturalist.org/photos/25673824/square.jpeg",
-    "attribution": "(c) GERALD GREEN, all rights reserved, uploaded by GERALD GREEN",
+    "taxon_id": 5196,
+    "name": "Buteo swainsoni",
+    "common_name": "Swainson's Hawk",
+    "photo": "https://static.inaturalist.org/photos/13820186/square.jpg",
+    "attribution": "(c) Gordon Dietzman, all rights reserved, uploaded by Gordon Dietzman",
+    "count": 7,
+    "ebird_count": 6,
+    "ebird_only": false,
+    "research_grade": 1,
+    "spaces": 11,
+    "score": 0.036891
+   },
+   {
+    "taxon_id": 42220,
+    "name": "Odocoileus hemionus",
+    "common_name": "Mule Deer",
+    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/42633041/square.jpg",
+    "attribution": "(c) Oregon Department of Fish & Wildlife, some rights reserved (CC BY-SA)",
+    "count": 1,
+    "ebird_count": 0,
+    "ebird_only": false,
+    "research_grade": 1,
+    "spaces": 9,
+    "score": 0.024366
+   },
+   {
+    "taxon_id": 60541,
+    "name": "Yucca glauca",
+    "common_name": "Great Plains yucca",
+    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/277447800/square.jpg",
+    "attribution": "(c) amkatros, some rights reserved (CC BY-NC)",
     "count": 1,
     "ebird_count": 0,
     "ebird_only": false,
     "research_grade": 1,
     "spaces": 8,
-    "score": 0.021344
+    "score": 0.024237
+   },
+   {
+    "taxon_id": 145223,
+    "name": "Geothlypis tolmiei",
+    "common_name": "MacGillivray's Warbler",
+    "photo": "https://static.inaturalist.org/photos/72354309/square.jpeg",
+    "attribution": "(c) Rand Rudland, all rights reserved, uploaded by Rand Rudland",
+    "count": 1,
+    "ebird_count": 0,
+    "ebird_only": false,
+    "research_grade": 1,
+    "spaces": 11,
+    "score": 0.014123
    }
   ],
   "ross": [
+   {
+    "taxon_id": 41663,
+    "name": "Procyon lotor",
+    "common_name": "Common Raccoon",
+    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/290431922/square.jpeg",
+    "attribution": "(c) Kat Halsey, some rights reserved (CC BY-NC), uploaded by Kat Halsey",
+    "count": 54,
+    "ebird_count": 0,
+    "ebird_only": false,
+    "research_grade": 54,
+    "spaces": 10,
+    "score": 0.127232
+   },
    {
     "taxon_id": 52673,
     "name": "Equisetum hyemale",
@@ -546,7 +559,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 1,
     "spaces": 2,
-    "score": 0.058913
+    "score": 0.089719
    },
    {
     "taxon_id": 63870,
@@ -554,38 +567,12 @@ window.FEATURED_SPECIES = {
     "common_name": "smooth horsetail",
     "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/200152810/square.jpg",
     "attribution": "(c) Anders Hastings, some rights reserved (CC BY), uploaded by Anders Hastings",
-    "count": 6,
+    "count": 5,
     "ebird_count": 0,
     "ebird_only": false,
     "research_grade": 2,
-    "spaces": 4,
-    "score": 0.047661
-   },
-   {
-    "taxon_id": 41663,
-    "name": "Procyon lotor",
-    "common_name": "Common Raccoon",
-    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/290431922/square.jpeg",
-    "attribution": "(c) Kat Halsey, some rights reserved (CC BY-NC), uploaded by Kat Halsey",
-    "count": 55,
-    "ebird_count": 0,
-    "ebird_only": false,
-    "research_grade": 55,
-    "spaces": 11,
-    "score": 0.041586
-   },
-   {
-    "taxon_id": 228315,
-    "name": "Platycryptus californicus",
-    "common_name": "California Flattened Jumping Spider",
-    "photo": "https://static.inaturalist.org/photos/62461838/square.jpg",
-    "attribution": "(c) msilver2, all rights reserved",
-    "count": 3,
-    "ebird_count": 0,
-    "ebird_only": false,
-    "research_grade": 3,
-    "spaces": 2,
-    "score": 0.038866
+    "spaces": 3,
+    "score": 0.079971
    },
    {
     "taxon_id": 126600,
@@ -598,20 +585,20 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 1,
     "spaces": 4,
-    "score": 0.025095
+    "score": 0.03635
    },
    {
-    "taxon_id": 204371,
-    "name": "Oenothera serrulata",
-    "common_name": "yellow sundrops",
-    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/216985625/square.jpeg",
-    "attribution": "(c) Bryn Scriver, some rights reserved (CC BY-NC), uploaded by Bryn Scriver",
-    "count": 1,
+    "taxon_id": 58896,
+    "name": "Glycyrrhiza lepidota",
+    "common_name": "Wild Licorice",
+    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/344545/square.JPG",
+    "attribution": "(c) Belinda Lo, some rights reserved (CC BY-NC-SA), uploaded by Belinda Lo",
+    "count": 6,
     "ebird_count": 0,
     "ebird_only": false,
-    "research_grade": 1,
-    "spaces": 1,
-    "score": 0.021593
+    "research_grade": 4,
+    "spaces": 6,
+    "score": 0.020504
    },
    {
     "taxon_id": 76091,
@@ -624,49 +611,75 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 1,
     "spaces": 2,
-    "score": 0.012955
+    "score": 0.018809
    },
    {
-    "taxon_id": 143030,
-    "name": "Catocala amatrix",
-    "common_name": "Sweetheart Underwing",
-    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/420629757/square.jpeg",
-    "attribution": "(c) David Issler, some rights reserved (CC BY-NC-ND), uploaded by David Issler",
+    "taxon_id": 168648,
+    "name": "Scirpus pallidus",
+    "common_name": "Pale Bulrush",
+    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/418053629/square.jpeg",
+    "attribution": "no rights reserved, uploaded by Kallum McDonald",
     "count": 1,
     "ebird_count": 0,
     "ebird_only": false,
     "research_grade": 1,
     "spaces": 2,
-    "score": 0.012955
+    "score": 0.018809
    },
    {
-    "taxon_id": 216299,
-    "name": "Catocala minuta",
-    "common_name": "Little Underwing",
-    "photo": "https://static.inaturalist.org/photos/13129932/square.jpg",
-    "attribution": "(c) David Beadle, all rights reserved, uploaded by David Beadle",
+    "taxon_id": 203866,
+    "name": "Rabdophaga strobiloides",
+    "common_name": "Willow Pinecone Gall Midge",
+    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/65844771/square.jpeg",
+    "attribution": "(c) cgbb2004, some rights reserved (CC BY-NC), uploaded by cgbb2004",
+    "count": 2,
+    "ebird_count": 0,
+    "ebird_only": false,
+    "research_grade": 2,
+    "spaces": 3,
+    "score": 0.018421
+   },
+   {
+    "taxon_id": 93897,
+    "name": "Amphiagrion abbreviatum",
+    "common_name": "Western Red Damsel",
+    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/74021/square.jpg",
+    "attribution": "(c) J. N. Stuart, some rights reserved (CC BY-NC-ND)",
     "count": 1,
     "ebird_count": 0,
     "ebird_only": false,
     "research_grade": 1,
-    "spaces": 2,
-    "score": 0.012955
+    "spaces": 3,
+    "score": 0.010849
    },
    {
-    "taxon_id": 216308,
-    "name": "Catocala parta",
-    "common_name": "Mother Underwing Moth",
-    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/386949962/square.jpeg",
-    "attribution": "(c) Angus Mossman, some rights reserved (CC BY-NC), uploaded by Angus Mossman",
+    "taxon_id": 61495,
+    "name": "Erythemis simplicicollis",
+    "common_name": "Eastern Pondhawk",
+    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/15850/square.jpg",
+    "attribution": "(c) Roger Smith, some rights reserved (CC BY-NC-ND)",
     "count": 1,
     "ebird_count": 0,
     "ebird_only": false,
     "research_grade": 1,
-    "spaces": 2,
-    "score": 0.012955
+    "spaces": 3,
+    "score": 0.010849
    }
   ],
   "city-park": [
+   {
+    "taxon_id": 146964,
+    "name": "Disholcaspis quercusmamma",
+    "common_name": "Oak Rough Bulletgall Wasp",
+    "photo": "https://static.inaturalist.org/photos/90631237/square.jpg",
+    "attribution": "(c) Denise, all rights reserved, uploaded by Denise",
+    "count": 10,
+    "ebird_count": 0,
+    "ebird_only": false,
+    "research_grade": 9,
+    "spaces": 1,
+    "score": 0.071545
+   },
    {
     "taxon_id": 7107,
     "name": "Aix sponsa",
@@ -678,7 +691,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 82,
     "spaces": 9,
-    "score": 0.054364
+    "score": 0.053716
    },
    {
     "taxon_id": 979755,
@@ -691,7 +704,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 5,
     "spaces": 1,
-    "score": 0.031973
+    "score": 0.030745
    },
    {
     "taxon_id": 4224,
@@ -704,7 +717,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 3,
     "spaces": 1,
-    "score": 0.031068
+    "score": 0.030623
    },
    {
     "taxon_id": 1090261,
@@ -717,7 +730,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 5,
     "spaces": 2,
-    "score": 0.029666
+    "score": 0.028425
    },
    {
     "taxon_id": 1454382,
@@ -730,20 +743,20 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 80,
     "spaces": 10,
-    "score": 0.025222
+    "score": 0.025579
    },
    {
-    "taxon_id": 146964,
-    "name": "Disholcaspis quercusmamma",
-    "common_name": "Oak Rough Bulletgall Wasp",
-    "photo": "https://static.inaturalist.org/photos/90631237/square.jpg",
-    "attribution": "(c) Denise, all rights reserved, uploaded by Denise",
-    "count": 10,
+    "taxon_id": 28378,
+    "name": "Thamnophis radix",
+    "common_name": "Plains Garter Snake",
+    "photo": "https://static.inaturalist.org/photos/412612177/square.jpg",
+    "attribution": "(c) Benjamin Genter, all rights reserved",
+    "count": 13,
     "ebird_count": 0,
     "ebird_only": false,
-    "research_grade": 9,
+    "research_grade": 13,
     "spaces": 4,
-    "score": 0.023829
+    "score": 0.020191
    },
    {
     "taxon_id": 558438,
@@ -756,7 +769,20 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 27,
     "spaces": 8,
-    "score": 0.018384
+    "score": 0.017296
+   },
+   {
+    "taxon_id": 4334,
+    "name": "Pelecanus erythrorhynchos",
+    "common_name": "American White Pelican",
+    "photo": "https://static.inaturalist.org/photos/68158229/square.jpg",
+    "attribution": "(c) Mason Maron, all rights reserved, uploaded by Mason Maron",
+    "count": 899,
+    "ebird_count": 830,
+    "ebird_only": false,
+    "research_grade": 69,
+    "spaces": 10,
+    "score": 0.016368
    },
    {
     "taxon_id": 7087,
@@ -769,33 +795,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 4,
     "spaces": 3,
-    "score": 0.013548
-   },
-   {
-    "taxon_id": 28378,
-    "name": "Thamnophis radix",
-    "common_name": "Plains Garter Snake",
-    "photo": "https://static.inaturalist.org/photos/412612177/square.jpg",
-    "attribution": "(c) Benjamin Genter, all rights reserved",
-    "count": 13,
-    "ebird_count": 0,
-    "ebird_only": false,
-    "research_grade": 13,
-    "spaces": 6,
-    "score": 0.010159
-   },
-   {
-    "taxon_id": 4361,
-    "name": "Larus glaucoides",
-    "common_name": "Iceland Gull",
-    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/111301421/square.jpg",
-    "attribution": "(c) David McCorquodale, some rights reserved (CC BY-NC), uploaded by David McCorquodale",
-    "count": 5,
-    "ebird_count": 3,
-    "ebird_only": false,
-    "research_grade": 2,
-    "spaces": 1,
-    "score": 0.010133
+    "score": 0.012999
    }
   ],
   "lee-martinez": [
@@ -810,7 +810,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 45,
     "spaces": 9,
-    "score": 0.041412
+    "score": 0.04245
    },
    {
     "taxon_id": 5416,
@@ -823,7 +823,72 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 4,
     "spaces": 1,
-    "score": 0.034082
+    "score": 0.032819
+   },
+   {
+    "taxon_id": 147457,
+    "name": "Nicrophorus tomentosus",
+    "common_name": "Tomentose Burying Beetle",
+    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/108945061/square.jpeg",
+    "attribution": "(c) Daryl Coldren, some rights reserved (CC BY-NC), uploaded by Daryl Coldren",
+    "count": 4,
+    "ebird_count": 0,
+    "ebird_only": false,
+    "research_grade": 4,
+    "spaces": 2,
+    "score": 0.019855
+   },
+   {
+    "taxon_id": 145300,
+    "name": "Acanthis flammea",
+    "common_name": "Redpoll",
+    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/226173/square.jpg",
+    "attribution": "(c) Bill Bouton, some rights reserved (CC BY-NC)",
+    "count": 146,
+    "ebird_count": 141,
+    "ebird_only": false,
+    "research_grade": 5,
+    "spaces": 5,
+    "score": 0.019533
+   },
+   {
+    "taxon_id": 116735,
+    "name": "Rudbeckia laciniata",
+    "common_name": "cutleaf coneflower",
+    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/234705640/square.jpg",
+    "attribution": "(c) kenttrulsson, some rights reserved (CC BY-NC), uploaded by kenttrulsson",
+    "count": 8,
+    "ebird_count": 0,
+    "ebird_only": false,
+    "research_grade": 7,
+    "spaces": 4,
+    "score": 0.018882
+   },
+   {
+    "taxon_id": 76451,
+    "name": "Corydalis aurea",
+    "common_name": "golden corydalis",
+    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/137327292/square.jpg",
+    "attribution": "(c) there_be_dragons, some rights reserved (CC BY-NC), uploaded by there_be_dragons",
+    "count": 8,
+    "ebird_count": 0,
+    "ebird_only": false,
+    "research_grade": 7,
+    "spaces": 4,
+    "score": 0.016943
+   },
+   {
+    "taxon_id": 27137,
+    "name": "Coluber constrictor",
+    "common_name": "North American Racer",
+    "photo": "https://static.inaturalist.org/photos/105329578/square.jpg",
+    "attribution": "(c) Jake Scott, all rights reserved, uploaded by Jake Scott",
+    "count": 4,
+    "ebird_count": 0,
+    "ebird_only": false,
+    "research_grade": 4,
+    "spaces": 2,
+    "score": 0.014819
    },
    {
     "taxon_id": 120015,
@@ -836,7 +901,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 1,
     "spaces": 1,
-    "score": 0.014401
+    "score": 0.013768
    },
    {
     "taxon_id": 70010,
@@ -849,100 +914,48 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 1,
     "spaces": 1,
-    "score": 0.014401
+    "score": 0.013768
    },
    {
-    "taxon_id": 116735,
-    "name": "Rudbeckia laciniata",
-    "common_name": "cutleaf coneflower",
-    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/234705640/square.jpg",
-    "attribution": "(c) kenttrulsson, some rights reserved (CC BY-NC), uploaded by kenttrulsson",
-    "count": 8,
+    "taxon_id": 63870,
+    "name": "Equisetum laevigatum",
+    "common_name": "smooth horsetail",
+    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/200152810/square.jpg",
+    "attribution": "(c) Anders Hastings, some rights reserved (CC BY), uploaded by Anders Hastings",
+    "count": 5,
     "ebird_count": 0,
     "ebird_only": false,
-    "research_grade": 7,
-    "spaces": 5,
-    "score": 0.014399
-   },
-   {
-    "taxon_id": 145300,
-    "name": "Acanthis flammea",
-    "common_name": "Redpoll",
-    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/226173/square.jpg",
-    "attribution": "(c) Bill Bouton, some rights reserved (CC BY-NC)",
-    "count": 146,
-    "ebird_count": 141,
-    "ebird_only": false,
-    "research_grade": 5,
-    "spaces": 6,
-    "score": 0.014149
-   },
-   {
-    "taxon_id": 76451,
-    "name": "Corydalis aurea",
-    "common_name": "golden corydalis",
-    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/137327292/square.jpg",
-    "attribution": "(c) there_be_dragons, some rights reserved (CC BY-NC), uploaded by there_be_dragons",
-    "count": 8,
-    "ebird_count": 0,
-    "ebird_only": false,
-    "research_grade": 7,
-    "spaces": 5,
-    "score": 0.013201
-   },
-   {
-    "taxon_id": 47726,
-    "name": "Acer negundo",
-    "common_name": "box elder",
-    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/207922999/square.jpg",
-    "attribution": "(c) \u0415\u0432\u0433\u0435\u043d\u0438\u0439 \u0415\u0433\u043e\u0440\u0435\u0439\u0447\u0435\u043d\u043a\u043e\u0432, some rights reserved (CC BY), uploaded by \u0415\u0432\u0433\u0435\u043d\u0438\u0439 \u0415\u0433\u043e\u0440\u0435\u0439\u0447\u0435\u043d\u043a\u043e\u0432",
-    "count": 27,
-    "ebird_count": 0,
-    "ebird_only": false,
-    "research_grade": 24,
-    "spaces": 9,
-    "score": 0.011698
-   },
-   {
-    "taxon_id": 147457,
-    "name": "Nicrophorus tomentosus",
-    "common_name": "Tomentose Burying Beetle",
-    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/108945061/square.jpeg",
-    "attribution": "(c) Daryl Coldren, some rights reserved (CC BY-NC), uploaded by Daryl Coldren",
-    "count": 4,
-    "ebird_count": 0,
-    "ebird_only": false,
-    "research_grade": 4,
-    "spaces": 4,
-    "score": 0.0104
-   },
-   {
-    "taxon_id": 48494,
-    "name": "Pleurotus ostreatus",
-    "common_name": "Oyster Mushroom",
-    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/166311914/square.jpg",
-    "attribution": "(c) Federico Calledda, some rights reserved (CC BY-NC), uploaded by Federico Calledda",
-    "count": 4,
-    "ebird_count": 0,
-    "ebird_only": false,
-    "research_grade": 3,
+    "research_grade": 1,
     "spaces": 3,
-    "score": 0.010178
+    "score": 0.013729
    }
   ],
   "mcmurry": [
+   {
+    "taxon_id": 239040,
+    "name": "Zonotrichia leucophrys oriantha",
+    "common_name": "Mountain White-crowned Sparrow",
+    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/67485396/square.jpg",
+    "attribution": "(c) Nature Ali, some rights reserved (CC BY-NC-ND), uploaded by Nature Ali",
+    "count": 80,
+    "ebird_count": 79,
+    "ebird_only": false,
+    "research_grade": 1,
+    "spaces": 1,
+    "score": 0.133638
+   },
    {
     "taxon_id": 42223,
     "name": "Odocoileus virginianus",
     "common_name": "White-tailed Deer",
     "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/110157765/square.jpg",
     "attribution": "(c) jefferykarafa, some rights reserved (CC BY-NC), uploaded by jefferykarafa",
-    "count": 64,
+    "count": 62,
     "ebird_count": 0,
     "ebird_only": false,
-    "research_grade": 64,
+    "research_grade": 62,
     "spaces": 7,
-    "score": 0.077596
+    "score": 0.084441
    },
    {
     "taxon_id": 120007,
@@ -955,7 +968,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 2,
     "spaces": 1,
-    "score": 0.041488
+    "score": 0.047173
    },
    {
     "taxon_id": 57730,
@@ -963,25 +976,12 @@ window.FEATURED_SPECIES = {
     "common_name": "western blue flag",
     "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/1899110/square.jpg",
     "attribution": "(c) stellaginella, some rights reserved (CC BY-NC), uploaded by stellaginella",
-    "count": 12,
+    "count": 11,
     "ebird_count": 0,
     "ebird_only": false,
-    "research_grade": 12,
-    "spaces": 5,
-    "score": 0.027462
-   },
-   {
-    "taxon_id": 169718,
-    "name": "Thermopsis divaricarpa",
-    "common_name": "spreadfruit goldenbanner",
-    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/2109302/square.jpg",
-    "attribution": "(c) Hollis Marriott, some rights reserved (CC BY-NC), uploaded by Hollis Marriott",
-    "count": 4,
-    "ebird_count": 0,
-    "ebird_only": false,
-    "research_grade": 0,
-    "spaces": 2,
-    "score": 0.022834
+    "research_grade": 11,
+    "spaces": 4,
+    "score": 0.036262
    },
    {
     "taxon_id": 63547,
@@ -989,25 +989,51 @@ window.FEATURED_SPECIES = {
     "common_name": "purple prairie clover",
     "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/20428895/square.jpeg",
     "attribution": "(c) dleaon1, some rights reserved (CC BY-NC), uploaded by dleaon1",
-    "count": 15,
+    "count": 14,
     "ebird_count": 0,
     "ebird_only": false,
-    "research_grade": 14,
+    "research_grade": 13,
     "spaces": 6,
-    "score": 0.022784
+    "score": 0.023962
    },
    {
-    "taxon_id": 52673,
-    "name": "Equisetum hyemale",
-    "common_name": "rough horsetail",
-    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/90404402/square.jpg",
-    "attribution": "(c) Tom Kaye, some rights reserved (CC BY-NC), uploaded by Tom Kaye",
-    "count": 4,
+    "taxon_id": 42051,
+    "name": "Canis latrans",
+    "common_name": "Coyote",
+    "photo": "https://static.inaturalist.org/photos/10963085/square.jpg",
+    "attribution": "(c) Jorge Velez, all rights reserved, uploaded by Jorge Velez",
+    "count": 11,
+    "ebird_count": 0,
+    "ebird_only": false,
+    "research_grade": 9,
+    "spaces": 6,
+    "score": 0.02342
+   },
+   {
+    "taxon_id": 117440,
+    "name": "Eutrochium maculatum",
+    "common_name": "spotted Joe-Pye weed",
+    "photo": "https://static.inaturalist.org/photos/88787579/square.jpeg",
+    "attribution": "(c) Adrian Sydor, all rights reserved, uploaded by Adrian Sydor",
+    "count": 2,
     "ebird_count": 0,
     "ebird_only": false,
     "research_grade": 2,
-    "spaces": 2,
-    "score": 0.019542
+    "spaces": 1,
+    "score": 0.020043
+   },
+   {
+    "taxon_id": 28403,
+    "name": "Thamnophis elegans vagrans",
+    "common_name": "Wandering Garter Snake",
+    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/3624/square.jpg",
+    "attribution": "(c) J. N. Stuart, some rights reserved (CC BY-NC-ND)",
+    "count": 2,
+    "ebird_count": 0,
+    "ebird_only": false,
+    "research_grade": 2,
+    "spaces": 1,
+    "score": 0.020043
    },
    {
     "taxon_id": 43794,
@@ -1020,232 +1046,219 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 9,
     "spaces": 5,
-    "score": 0.01647
+    "score": 0.019168
    },
    {
-    "taxon_id": 42051,
-    "name": "Canis latrans",
-    "common_name": "Coyote",
-    "photo": "https://static.inaturalist.org/photos/10963085/square.jpg",
-    "attribution": "(c) Jorge Velez, all rights reserved, uploaded by Jorge Velez",
-    "count": 11,
+    "taxon_id": 169718,
+    "name": "Thermopsis divaricarpa",
+    "common_name": "spreadfruit goldenbanner",
+    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/2109302/square.jpg",
+    "attribution": "(c) Hollis Marriott, some rights reserved (CC BY-NC), uploaded by Hollis Marriott",
+    "count": 3,
+    "ebird_count": 0,
+    "ebird_only": false,
+    "research_grade": 0,
+    "spaces": 2,
+    "score": 0.017845
+   }
+  ],
+  "kingfisher-point": [
+   {
+    "taxon_id": 148137,
+    "name": "Lygodesmia juncea",
+    "common_name": "rush skeletonplant",
+    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/4173621/square.jpg",
+    "attribution": "(c) Ken Bosma, some rights reserved (CC BY-NC), uploaded by Ken Bosma",
+    "count": 4,
+    "ebird_count": 0,
+    "ebird_only": false,
+    "research_grade": 4,
+    "spaces": 1,
+    "score": 0.049729
+   },
+   {
+    "taxon_id": 1194772,
+    "name": "Tramea darwini",
+    "common_name": "Striped Saddlebags",
+    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/4327882/square.jpg",
+    "attribution": "(c) Eric Isley, some rights reserved (CC BY-NC), uploaded by Eric Isley",
+    "count": 4,
+    "ebird_count": 0,
+    "ebird_only": false,
+    "research_grade": 4,
+    "spaces": 1,
+    "score": 0.049729
+   },
+   {
+    "taxon_id": 136563,
+    "name": "Coccinella novemnotata",
+    "common_name": "Nine-spotted Lady Beetle",
+    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/5385272/square.jpeg",
+    "attribution": "(c) Jason M Crockwell, some rights reserved (CC BY-NC-ND), uploaded by Jason M Crockwell",
+    "count": 9,
     "ebird_count": 0,
     "ebird_only": false,
     "research_grade": 9,
-    "spaces": 7,
-    "score": 0.015358
+    "spaces": 5,
+    "score": 0.031119
    },
    {
-    "taxon_id": 116735,
-    "name": "Rudbeckia laciniata",
-    "common_name": "cutleaf coneflower",
-    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/234705640/square.jpg",
-    "attribution": "(c) kenttrulsson, some rights reserved (CC BY-NC), uploaded by kenttrulsson",
+    "taxon_id": 164672,
+    "name": "Leymus cinereus",
+    "common_name": "Great Basin Wildrye",
+    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/4171726/square.jpg",
+    "attribution": "(c) pam_reschke, some rights reserved (CC BY-NC), uploaded by pam_reschke",
+    "count": 5,
+    "ebird_count": 0,
+    "ebird_only": false,
+    "research_grade": 3,
+    "spaces": 3,
+    "score": 0.028161
+   },
+   {
+    "taxon_id": 119936,
+    "name": "Vitis riparia",
+    "common_name": "riverbank grape",
+    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/9312463/square.jpeg",
+    "attribution": "(c) Sara Rall, some rights reserved (CC BY-NC), uploaded by Sara Rall",
+    "count": 4,
+    "ebird_count": 0,
+    "ebird_only": false,
+    "research_grade": 3,
+    "spaces": 2,
+    "score": 0.0274
+   },
+   {
+    "taxon_id": 155274,
+    "name": "Camnula pellucida",
+    "common_name": "Clear-winged Grasshopper",
+    "photo": "https://static.inaturalist.org/photos/227045025/square.jpg",
+    "attribution": "(c) Paule Hjertaas, all rights reserved",
+    "count": 2,
+    "ebird_count": 0,
+    "ebird_only": false,
+    "research_grade": 2,
+    "spaces": 1,
+    "score": 0.021164
+   },
+   {
+    "taxon_id": 790446,
+    "name": "Eleodes carbonaria obsoleta",
+    "common_name": "",
+    "photo": "https://static.inaturalist.org/photos/237317540/square.jpg",
+    "attribution": "(c) i_fox, all rights reserved, uploaded by i_fox",
+    "count": 2,
+    "ebird_count": 0,
+    "ebird_only": false,
+    "research_grade": 2,
+    "spaces": 1,
+    "score": 0.021164
+   },
+   {
+    "taxon_id": 60347,
+    "name": "Pituophis catenifer sayi",
+    "common_name": "Bullsnake",
+    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/185674776/square.jpg",
+    "attribution": "(c) Radd Icenoggle, some rights reserved (CC BY-NC), uploaded by Radd Icenoggle",
+    "count": 10,
+    "ebird_count": 0,
+    "ebird_only": false,
+    "research_grade": 10,
+    "spaces": 4,
+    "score": 0.020095
+   },
+   {
+    "taxon_id": 128994,
+    "name": "Coccinella transversoguttata",
+    "common_name": "Transverse Lady Beetle",
+    "photo": "https://static.inaturalist.org/photos/5942939/square.jpg",
+    "attribution": "(c) Alison Kondler, all rights reserved, uploaded by Alison Kondler",
     "count": 6,
     "ebird_count": 0,
     "ebird_only": false,
     "research_grade": 6,
     "spaces": 5,
-    "score": 0.011374
+    "score": 0.017589
    },
    {
-    "taxon_id": 117440,
-    "name": "Eutrochium maculatum",
-    "common_name": "spotted Joe-Pye weed",
-    "photo": "https://static.inaturalist.org/photos/88787579/square.jpeg",
-    "attribution": "(c) Adrian Sydor, all rights reserved, uploaded by Adrian Sydor",
-    "count": 2,
-    "ebird_count": 0,
-    "ebird_only": false,
-    "research_grade": 2,
-    "spaces": 2,
-    "score": 0.01049
-   }
-  ],
-  "kingfisher-point": [
-   {
-    "taxon_id": 127457,
-    "name": "Idia americalis",
-    "common_name": "American Idia Moth",
-    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/2909312/square.JPG",
-    "attribution": "(c) Nick Block, some rights reserved (CC BY), uploaded by Nick Block",
-    "count": 38,
-    "ebird_count": 0,
-    "ebird_only": false,
-    "research_grade": 38,
-    "spaces": 2,
-    "score": 0.145858
-   },
-   {
-    "taxon_id": 321779,
-    "name": "Chrysoteuchia topiarius",
-    "common_name": "Topiary Grass-veneer",
-    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/1004550/square.jpg",
-    "attribution": "(c) Andy Reago & Chrissy McClarren, some rights reserved (CC BY)",
-    "count": 24,
-    "ebird_count": 0,
-    "ebird_only": false,
-    "research_grade": 20,
-    "spaces": 1,
-    "score": 0.133344
-   },
-   {
-    "taxon_id": 553984,
-    "name": "Parapediasia teterrellus",
-    "common_name": "Bluegrass Webworm Moth",
-    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/169757/square.jpg",
-    "attribution": "(c) Don Loarie, some rights reserved (CC BY)",
-    "count": 23,
-    "ebird_count": 0,
-    "ebird_only": false,
-    "research_grade": 2,
-    "spaces": 1,
-    "score": 0.126813
-   },
-   {
-    "taxon_id": 127431,
-    "name": "Emmelina monodactyla",
-    "common_name": "Morning-glory Plume Moth",
-    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/189904375/square.jpg",
-    "attribution": "(c) Ian Wright, some rights reserved (CC BY-NC), uploaded by Ian Wright",
-    "count": 37,
-    "ebird_count": 0,
-    "ebird_only": false,
-    "research_grade": 16,
-    "spaces": 3,
-    "score": 0.100994
-   },
-   {
-    "taxon_id": 127460,
-    "name": "Idia aemula",
-    "common_name": "Common Idia Moth",
-    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/782597/square.JPG",
-    "attribution": "(c) Royal Tyler, some rights reserved (CC BY-NC-SA), uploaded by Royal Tyler",
-    "count": 25,
-    "ebird_count": 0,
-    "ebird_only": false,
-    "research_grade": 23,
-    "spaces": 2,
-    "score": 0.081156
-   },
-   {
-    "taxon_id": 201342,
-    "name": "Chalcoela iphitalis",
-    "common_name": "Sooty-winged Chalcoela Moth",
-    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/4872051/square.jpg",
-    "attribution": "(c) Fyn Kynd, some rights reserved (CC BY-SA), uploaded by Fyn Kynd",
-    "count": 15,
-    "ebird_count": 0,
-    "ebird_only": false,
-    "research_grade": 15,
-    "spaces": 1,
-    "score": 0.076316
-   },
-   {
-    "taxon_id": 119066,
-    "name": "Idia lubricalis",
-    "common_name": "Glossy Black Idia Moth",
-    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/4416466/square.jpg",
-    "attribution": "(c) Laura Gaudette, some rights reserved (CC BY), uploaded by Laura Gaudette",
+    "taxon_id": 68138,
+    "name": "Sympetrum corruptum",
+    "common_name": "Variegated Meadowhawk",
+    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/551093205/square.jpg",
+    "attribution": "(c) jj1228, some rights reserved (CC BY-NC), uploaded by jj1228",
     "count": 14,
     "ebird_count": 0,
     "ebird_only": false,
-    "research_grade": 6,
-    "spaces": 1,
-    "score": 0.070266
-   },
-   {
-    "taxon_id": 219286,
-    "name": "Ephestiodes gilvescentella",
-    "common_name": "Dusky Raisin Moth",
-    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/117247298/square.jpg",
-    "attribution": "(c) Victor Engel, some rights reserved (CC BY), uploaded by Victor Engel",
-    "count": 20,
-    "ebird_count": 0,
-    "ebird_only": false,
-    "research_grade": 0,
-    "spaces": 2,
-    "score": 0.067545
-   },
-   {
-    "taxon_id": 214958,
-    "name": "Bedellia somnulentella",
-    "common_name": "Morning-glory Leafminer Moth",
-    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/49894513/square.jpeg",
-    "attribution": "(c) suegregoire, some rights reserved (CC BY-NC), uploaded by suegregoire",
-    "count": 13,
-    "ebird_count": 0,
-    "ebird_only": false,
-    "research_grade": 8,
-    "spaces": 1,
-    "score": 0.064287
-   },
-   {
-    "taxon_id": 143000,
-    "name": "Crambus praefectellus",
-    "common_name": "Common Grass-veneer",
-    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/88485042/square.jpeg",
-    "attribution": "(c) a_anctil, some rights reserved (CC BY-NC)",
-    "count": 12,
-    "ebird_count": 0,
-    "ebird_only": false,
-    "research_grade": 10,
-    "spaces": 1,
-    "score": 0.058385
+    "research_grade": 14,
+    "spaces": 7,
+    "score": 0.017421
    }
   ],
   "riverbend-ponds": [
+   {
+    "taxon_id": 236980,
+    "name": "Colaptes auratus cafer",
+    "common_name": "Northern Red-shafted Flicker",
+    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/262694065/square.jpeg",
+    "attribution": "(c) Dave Drum, some rights reserved (CC BY-NC), uploaded by Dave Drum",
+    "count": 2545,
+    "ebird_count": 2542,
+    "ebird_only": false,
+    "research_grade": 3,
+    "spaces": 3,
+    "score": 0.529261
+   },
+   {
+    "taxon_id": 123676,
+    "name": "Anas crecca carolinensis",
+    "common_name": "American Green-winged Teal",
+    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/180283169/square.jpg",
+    "attribution": "(c) Thijs Valkenburg, some rights reserved (CC BY-NC), uploaded by Thijs Valkenburg",
+    "count": 1027,
+    "ebird_count": 1025,
+    "ebird_only": false,
+    "research_grade": 2,
+    "spaces": 1,
+    "score": 0.346797
+   },
+   {
+    "taxon_id": 132704,
+    "name": "Setophaga coronata coronata",
+    "common_name": "Myrtle Warbler",
+    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/271210824/square.jpg",
+    "attribution": "(c) Willem Span, some rights reserved (CC BY), uploaded by Willem Span",
+    "count": 269,
+    "ebird_count": 267,
+    "ebird_only": false,
+    "research_grade": 2,
+    "spaces": 1,
+    "score": 0.076548
+   },
    {
     "taxon_id": 39556,
     "name": "Apalone spinifera",
     "common_name": "Spiny Softshell",
     "photo": "https://static.inaturalist.org/photos/452419/square.jpg",
     "attribution": "(c) Filip Tkaczyk, all rights reserved, uploaded by Filip Tkaczyk",
-    "count": 35,
-    "ebird_count": 0,
-    "ebird_only": false,
-    "research_grade": 35,
-    "spaces": 2,
-    "score": 0.06043
-   },
-   {
-    "taxon_id": 53268,
-    "name": "Maianthemum stellatum",
-    "common_name": "star-flowered lily-of-the-valley",
-    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/5315/square.jpg",
-    "attribution": "(c) Anita, some rights reserved (CC BY-NC)",
-    "count": 24,
-    "ebird_count": 0,
-    "ebird_only": false,
-    "research_grade": 21,
-    "spaces": 4,
-    "score": 0.015315
-   },
-   {
-    "taxon_id": 39771,
-    "name": "Chrysemys picta",
-    "common_name": "Painted Turtle",
-    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/9927445/square.jpg",
-    "attribution": "(c) Susan Elliott, some rights reserved (CC BY-NC), uploaded by Susan Elliott",
-    "count": 67,
-    "ebird_count": 0,
-    "ebird_only": false,
-    "research_grade": 67,
-    "spaces": 8,
-    "score": 0.014793
-   },
-   {
-    "taxon_id": 125381,
-    "name": "Asclepias incarnata",
-    "common_name": "swamp milkweed",
-    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/21590017/square.jpg",
-    "attribution": "(c) aarongunnar, some rights reserved (CC BY), uploaded by aarongunnar",
     "count": 34,
     "ebird_count": 0,
     "ebird_only": false,
-    "research_grade": 32,
+    "research_grade": 34,
+    "spaces": 2,
+    "score": 0.076004
+   },
+   {
+    "taxon_id": 39773,
+    "name": "Chrysemys picta bellii",
+    "common_name": "Western Painted Turtle",
+    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/602756/square.jpg",
+    "attribution": "(c) J. N. Stuart, some rights reserved (CC BY-NC-ND)",
+    "count": 56,
+    "ebird_count": 0,
+    "ebird_only": false,
+    "research_grade": 56,
     "spaces": 5,
-    "score": 0.013811
+    "score": 0.045158
    },
    {
     "taxon_id": 49399,
@@ -1257,73 +1270,60 @@ window.FEATURED_SPECIES = {
     "ebird_count": 0,
     "ebird_only": false,
     "research_grade": 2,
-    "spaces": 3,
-    "score": 0.013291
-   },
-   {
-    "taxon_id": 113502,
-    "name": "Sympetrum costiferum",
-    "common_name": "Saffron-winged Meadowhawk",
-    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/158746220/square.jpg",
-    "attribution": "(c) Cameron Eckert, some rights reserved (CC BY-NC), uploaded by Cameron Eckert",
-    "count": 8,
-    "ebird_count": 0,
-    "ebird_only": false,
-    "research_grade": 8,
     "spaces": 2,
-    "score": 0.01031
+    "score": 0.022996
    },
    {
-    "taxon_id": 880921,
-    "name": "Eustoma russellianum",
-    "common_name": "showy prairie gentian",
-    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/50842473/square.jpg",
-    "attribution": "(c) cherishwilliams, some rights reserved (CC BY-NC), uploaded by cherishwilliams",
-    "count": 5,
+    "taxon_id": 29306,
+    "name": "Nerodia sipedon sipedon",
+    "common_name": "Northern Watersnake",
+    "photo": "https://static.inaturalist.org/photos/409700/square.jpg",
+    "attribution": "(c) John Beatty, all rights reserved",
+    "count": 11,
     "ebird_count": 0,
     "ebird_only": false,
-    "research_grade": 3,
-    "spaces": 1,
-    "score": 0.009569
+    "research_grade": 11,
+    "spaces": 2,
+    "score": 0.018567
    },
    {
-    "taxon_id": 58113,
-    "name": "Atriplex canescens",
-    "common_name": "Fourwing Saltbush",
-    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/135327420/square.jpg",
-    "attribution": "(c) Bobby McCabe, some rights reserved (CC BY), uploaded by Bobby McCabe",
-    "count": 27,
+    "taxon_id": 125381,
+    "name": "Asclepias incarnata",
+    "common_name": "swamp milkweed",
+    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/21590017/square.jpg",
+    "attribution": "(c) aarongunnar, some rights reserved (CC BY), uploaded by aarongunnar",
+    "count": 33,
     "ebird_count": 0,
     "ebird_only": false,
-    "research_grade": 19,
+    "research_grade": 31,
     "spaces": 5,
-    "score": 0.00952
+    "score": 0.017415
    },
    {
-    "taxon_id": 58795,
-    "name": "Apocynum cannabinum",
-    "common_name": "hemp dogbane",
-    "photo": "https://static.inaturalist.org/photos/106225/square.jpg",
-    "attribution": "(c) J. N. Stuart, all rights reserved, uploaded by J. N. Stuart",
-    "count": 37,
+    "taxon_id": 60347,
+    "name": "Pituophis catenifer sayi",
+    "common_name": "Bullsnake",
+    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/185674776/square.jpg",
+    "attribution": "(c) Radd Icenoggle, some rights reserved (CC BY-NC), uploaded by Radd Icenoggle",
+    "count": 29,
     "ebird_count": 0,
     "ebird_only": false,
-    "research_grade": 20,
-    "spaces": 6,
-    "score": 0.009314
+    "research_grade": 29,
+    "spaces": 4,
+    "score": 0.015306
    },
    {
-    "taxon_id": 144455,
-    "name": "Ardea alba",
-    "common_name": "Great Egret",
-    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/56653891/square.jpg",
-    "attribution": "(c) daverowe, some rights reserved (CC BY-NC)",
-    "count": 644,
-    "ebird_count": 615,
+    "taxon_id": 51271,
+    "name": "Trachemys scripta elegans",
+    "common_name": "Red-eared Slider",
+    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/107072446/square.jpg",
+    "attribution": "(c) Laurent Lebois \u00a9, some rights reserved (CC BY)",
+    "count": 16,
+    "ebird_count": 0,
     "ebird_only": false,
-    "research_grade": 27,
-    "spaces": 7,
-    "score": 0.007804
+    "research_grade": 16,
+    "spaces": 4,
+    "score": 0.013113
    }
   ],
   "pineridge": [
@@ -1333,12 +1333,25 @@ window.FEATURED_SPECIES = {
     "common_name": "Front Range Twinpod",
     "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/270742516/square.jpeg",
     "attribution": "(c) Helen Ann Wood, some rights reserved (CC BY-NC), uploaded by Helen Ann Wood",
-    "count": 150,
+    "count": 147,
     "ebird_count": 0,
     "ebird_only": false,
-    "research_grade": 148,
+    "research_grade": 145,
     "spaces": 1,
-    "score": 0.406198
+    "score": 0.498273
+   },
+   {
+    "taxon_id": 46179,
+    "name": "Cynomys ludovicianus",
+    "common_name": "Black-tailed Prairie Dog",
+    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/7688931/square.jpg",
+    "attribution": "(c) Meghan Cassidy, some rights reserved (CC BY-SA), uploaded by Meghan Cassidy",
+    "count": 240,
+    "ebird_count": 0,
+    "ebird_only": false,
+    "research_grade": 239,
+    "spaces": 4,
+    "score": 0.172763
    },
    {
     "taxon_id": 169844,
@@ -1351,20 +1364,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 28,
     "spaces": 1,
-    "score": 0.083444
-   },
-   {
-    "taxon_id": 46179,
-    "name": "Cynomys ludovicianus",
-    "common_name": "Black-tailed Prairie Dog",
-    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/7688931/square.jpg",
-    "attribution": "(c) Meghan Cassidy, some rights reserved (CC BY-SA), uploaded by Meghan Cassidy",
-    "count": 250,
-    "ebird_count": 0,
-    "ebird_only": false,
-    "research_grade": 249,
-    "spaces": 6,
-    "score": 0.083397
+    "score": 0.105066
    },
    {
     "taxon_id": 159025,
@@ -1377,7 +1377,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 36,
     "spaces": 1,
-    "score": 0.075809
+    "score": 0.095474
    },
    {
     "taxon_id": 165801,
@@ -1385,38 +1385,12 @@ window.FEATURED_SPECIES = {
     "common_name": "Howard's Evening Primrose",
     "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/134906950/square.jpeg",
     "attribution": "(c) dleterne, some rights reserved (CC BY-NC), uploaded by dleterne",
-    "count": 36,
+    "count": 33,
     "ebird_count": 0,
     "ebird_only": false,
-    "research_grade": 22,
+    "research_grade": 20,
     "spaces": 1,
-    "score": 0.075809
-   },
-   {
-    "taxon_id": 52378,
-    "name": "Cercocarpus montanus",
-    "common_name": "Alderleaf Mountain Mahogany",
-    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/4580/square.jpg",
-    "attribution": "(c) Carol Jacobs-Carre, some rights reserved (CC BY-NC-ND)",
-    "count": 56,
-    "ebird_count": 0,
-    "ebird_only": false,
-    "research_grade": 55,
-    "spaces": 2,
-    "score": 0.053327
-   },
-   {
-    "taxon_id": 120507,
-    "name": "Euphorbia marginata",
-    "common_name": "snow-on-the-mountain",
-    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/9591280/square.jpg",
-    "attribution": "(c) Doug Grinbergs, some rights reserved (CC BY-NC), uploaded by Doug Grinbergs",
-    "count": 79,
-    "ebird_count": 0,
-    "ebird_only": false,
-    "research_grade": 74,
-    "spaces": 2,
-    "score": 0.049585
+    "score": 0.086012
    },
    {
     "taxon_id": 166743,
@@ -1424,25 +1398,25 @@ window.FEATURED_SPECIES = {
     "common_name": "wedgeleaf frogfruit",
     "photo": "https://static.inaturalist.org/photos/64582568/square.jpg",
     "attribution": "(c) Van Truan, all rights reserved, uploaded by Van Truan",
-    "count": 47,
+    "count": 46,
     "ebird_count": 0,
     "ebird_only": false,
-    "research_grade": 45,
+    "research_grade": 44,
     "spaces": 2,
-    "score": 0.049556
+    "score": 0.058391
    },
    {
-    "taxon_id": 166436,
-    "name": "Penstemon secundiflorus",
-    "common_name": "Sidebells Penstemon",
-    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/40838947/square.jpg",
-    "attribution": "(c) dlehle, some rights reserved (CC BY-NC), uploaded by dlehle",
-    "count": 36,
+    "taxon_id": 120507,
+    "name": "Euphorbia marginata",
+    "common_name": "snow-on-the-mountain",
+    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/9591280/square.jpg",
+    "attribution": "(c) Doug Grinbergs, some rights reserved (CC BY-NC), uploaded by Doug Grinbergs",
+    "count": 73,
     "ebird_count": 0,
     "ebird_only": false,
-    "research_grade": 27,
+    "research_grade": 68,
     "spaces": 2,
-    "score": 0.04707
+    "score": 0.056629
    },
    {
     "taxon_id": 165309,
@@ -1455,7 +1429,33 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 10,
     "spaces": 1,
-    "score": 0.044085
+    "score": 0.055595
+   },
+   {
+    "taxon_id": 52378,
+    "name": "Cercocarpus montanus",
+    "common_name": "Alderleaf Mountain Mahogany",
+    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/4580/square.jpg",
+    "attribution": "(c) Carol Jacobs-Carre, some rights reserved (CC BY-NC-ND)",
+    "count": 47,
+    "ebird_count": 0,
+    "ebird_only": false,
+    "research_grade": 46,
+    "spaces": 2,
+    "score": 0.052012
+   },
+   {
+    "taxon_id": 158756,
+    "name": "Asclepias pumila",
+    "common_name": "plains milkweed",
+    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/18119388/square.jpg",
+    "attribution": "(c) Mark Fishbein, some rights reserved (CC BY-NC), uploaded by Mark Fishbein",
+    "count": 44,
+    "ebird_count": 0,
+    "ebird_only": false,
+    "research_grade": 34,
+    "spaces": 2,
+    "score": 0.050933
    }
   ],
   "maxwell": [
@@ -1470,7 +1470,20 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 40,
     "spaces": 2,
-    "score": 0.278641
+    "score": 0.285478
+   },
+   {
+    "taxon_id": 46179,
+    "name": "Cynomys ludovicianus",
+    "common_name": "Black-tailed Prairie Dog",
+    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/7688931/square.jpg",
+    "attribution": "(c) Meghan Cassidy, some rights reserved (CC BY-SA), uploaded by Meghan Cassidy",
+    "count": 44,
+    "ebird_count": 0,
+    "ebird_only": false,
+    "research_grade": 41,
+    "spaces": 4,
+    "score": 0.120123
    },
    {
     "taxon_id": 163256,
@@ -1483,33 +1496,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 4,
     "spaces": 2,
-    "score": 0.094948
-   },
-   {
-    "taxon_id": 79495,
-    "name": "Verbesina encelioides",
-    "common_name": "cowpen daisy",
-    "photo": "https://static.inaturalist.org/photos/24493401/square.jpg",
-    "attribution": "(c) RCBuck, all rights reserved, uploaded by RCBuck",
-    "count": 11,
-    "ebird_count": 0,
-    "ebird_only": false,
-    "research_grade": 6,
-    "spaces": 3,
-    "score": 0.07722
-   },
-   {
-    "taxon_id": 46179,
-    "name": "Cynomys ludovicianus",
-    "common_name": "Black-tailed Prairie Dog",
-    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/7688931/square.jpg",
-    "attribution": "(c) Meghan Cassidy, some rights reserved (CC BY-SA), uploaded by Meghan Cassidy",
-    "count": 45,
-    "ebird_count": 0,
-    "ebird_only": false,
-    "research_grade": 42,
-    "spaces": 6,
-    "score": 0.076946
+    "score": 0.096396
    },
    {
     "taxon_id": 165348,
@@ -1521,8 +1508,34 @@ window.FEATURED_SPECIES = {
     "ebird_count": 0,
     "ebird_only": false,
     "research_grade": 1,
+    "spaces": 1,
+    "score": 0.087352
+   },
+   {
+    "taxon_id": 79495,
+    "name": "Verbesina encelioides",
+    "common_name": "cowpen daisy",
+    "photo": "https://static.inaturalist.org/photos/24493401/square.jpg",
+    "attribution": "(c) RCBuck, all rights reserved, uploaded by RCBuck",
+    "count": 10,
+    "ebird_count": 0,
+    "ebird_only": false,
+    "research_grade": 6,
+    "spaces": 3,
+    "score": 0.068902
+   },
+   {
+    "taxon_id": 52378,
+    "name": "Cercocarpus montanus",
+    "common_name": "Alderleaf Mountain Mahogany",
+    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/4580/square.jpg",
+    "attribution": "(c) Carol Jacobs-Carre, some rights reserved (CC BY-NC-ND)",
+    "count": 10,
+    "ebird_count": 0,
+    "ebird_only": false,
+    "research_grade": 10,
     "spaces": 2,
-    "score": 0.053802
+    "score": 0.047968
    },
    {
     "taxon_id": 169842,
@@ -1535,20 +1548,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 2,
     "spaces": 1,
-    "score": 0.046558
-   },
-   {
-    "taxon_id": 59924,
-    "name": "Lithospermum incisum",
-    "common_name": "narrowleaf puccoon",
-    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/6459442/square.jpg",
-    "attribution": "(c) Brent Franklin, some rights reserved (CC BY-NC), uploaded by Brent Franklin",
-    "count": 7,
-    "ebird_count": 0,
-    "ebird_only": false,
-    "research_grade": 7,
-    "spaces": 2,
-    "score": 0.041303
+    "score": 0.047195
    },
    {
     "taxon_id": 81526,
@@ -1561,33 +1561,33 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 6,
     "spaces": 3,
-    "score": 0.039924
+    "score": 0.044761
    },
    {
-    "taxon_id": 52378,
-    "name": "Cercocarpus montanus",
-    "common_name": "Alderleaf Mountain Mahogany",
-    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/4580/square.jpg",
-    "attribution": "(c) Carol Jacobs-Carre, some rights reserved (CC BY-NC-ND)",
-    "count": 9,
+    "taxon_id": 76630,
+    "name": "Delphinium nuttallianum",
+    "common_name": "upland larkspur",
+    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/127923497/square.jpeg",
+    "attribution": "(c) Ryan Durand, some rights reserved (CC BY-NC), uploaded by Ryan Durand",
+    "count": 4,
     "ebird_count": 0,
     "ebird_only": false,
-    "research_grade": 9,
+    "research_grade": 3,
     "spaces": 2,
-    "score": 0.038236
+    "score": 0.041393
    },
    {
-    "taxon_id": 49647,
-    "name": "Leucocrinum montanum",
-    "common_name": "common starlily",
-    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/346458/square.jpg",
-    "attribution": "(c) Brent Miller, some rights reserved (CC BY-NC-ND)",
-    "count": 8,
+    "taxon_id": 78269,
+    "name": "Opuntia polyacantha",
+    "common_name": "Plains Pricklypear",
+    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/83108561/square.jpeg",
+    "attribution": "(c) Michael John Oldham, some rights reserved (CC BY-NC), uploaded by Michael John Oldham",
+    "count": 10,
     "ebird_count": 0,
     "ebird_only": false,
-    "research_grade": 8,
-    "spaces": 2,
-    "score": 0.037981
+    "research_grade": 7,
+    "spaces": 4,
+    "score": 0.03807
    }
   ],
   "csu-lagoon": [
