@@ -6,7 +6,7 @@ const TRENDS_CACHE = {
   "latest": {
     "observations": 876,
     "observers": 184,
-    "species": 234
+    "species": 235
   },
   "observations": {
     "2017-03": 1,
@@ -347,24 +347,24 @@ const TRENDS_CACHE = {
     "2025-03": 202,
     "2025-04": 203,
     "2025-05": 211,
-    "2025-06": 217,
-    "2025-07": 221,
-    "2025-08": 224,
-    "2025-09": 226,
-    "2025-10": 228,
-    "2025-11": 229,
-    "2025-12": 229,
-    "2026-01": 229,
-    "2026-02": 229,
-    "2026-03": 229,
-    "2026-04": 229,
-    "2026-05": 232,
-    "2026-06": 234,
-    "2026-07": 234,
-    "2026-08": 234,
-    "2026-09": 234,
-    "2026-10": 234,
-    "2026-11": 234
+    "2025-06": 218,
+    "2025-07": 222,
+    "2025-08": 225,
+    "2025-09": 227,
+    "2025-10": 229,
+    "2025-11": 230,
+    "2025-12": 230,
+    "2026-01": 230,
+    "2026-02": 230,
+    "2026-03": 230,
+    "2026-04": 230,
+    "2026-05": 233,
+    "2026-06": 235,
+    "2026-07": 235,
+    "2026-08": 235,
+    "2026-09": 235,
+    "2026-10": 235,
+    "2026-11": 235
   },
   "top_observers": {
     "observations": [
@@ -372,7 +372,7 @@ const TRENDS_CACHE = {
         "icon_url": "https://static.inaturalist.org/attachments/users/icons/5014946/medium.jpg?1717164124",
         "login": "your_local_snake_nerd",
         "observation_count": 100,
-        "species_count": 53
+        "species_count": 54
       },
       {
         "icon_url": "",
@@ -392,7 +392,7 @@ const TRENDS_CACHE = {
         "icon_url": "https://static.inaturalist.org/attachments/users/icons/5014946/medium.jpg?1717164124",
         "login": "your_local_snake_nerd",
         "observation_count": 100,
-        "species_count": 53
+        "species_count": 54
       },
       {
         "icon_url": "",
@@ -408,5 +408,5 @@ const TRENDS_CACHE = {
       }
     ]
   },
-  "updated": "2026-12-03"
+  "updated": "2026-12-06"
 };
