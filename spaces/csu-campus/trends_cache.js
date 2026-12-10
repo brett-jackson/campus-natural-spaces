@@ -4,9 +4,9 @@ const TRENDS_CACHE = {
   "cumulative": true,
   "interval": "month",
   "latest": {
-    "observations": 7362,
-    "observers": 1118,
-    "species": 1092
+    "observations": 7476,
+    "observers": 1120,
+    "species": 1094
   },
   "observations": {
     "1974-08": 1,
@@ -636,7 +636,7 @@ const TRENDS_CACHE = {
     "2026-08": 6897,
     "2026-09": 7164,
     "2026-10": 7309,
-    "2026-11": 7346
+    "2026-11": 7372
   },
   "observers": {
     "1974-08": 1,
@@ -1266,7 +1266,7 @@ const TRENDS_CACHE = {
     "2026-08": 1039,
     "2026-09": 1081,
     "2026-10": 1108,
-    "2026-11": 1118
+    "2026-11": 1119
   },
   "place_id": 195191,
   "species": {
@@ -1941,5 +1941,5 @@ const TRENDS_CACHE = {
       }
     ]
   },
-  "updated": "2026-12-08"
+  "updated": "2026-12-10"
 };
