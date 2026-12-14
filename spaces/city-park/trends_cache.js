@@ -4,7 +4,7 @@ const TRENDS_CACHE = {
   "cumulative": true,
   "interval": "month",
   "latest": {
-    "observations": 1980,
+    "observations": 1981,
     "observers": 391,
     "species": 424
   },
@@ -1636,10 +1636,10 @@ const TRENDS_CACHE = {
       {
         "icon_url": "https://static.inaturalist.org/attachments/users/icons/7876001/cf46ea5950b89100a092cdd99d9b7fad-medium.jpeg?1733199174",
         "login": "henry-holden",
-        "observation_count": 86,
-        "species_count": 48
+        "observation_count": 87,
+        "species_count": 49
       }
     ]
   },
-  "updated": "2026-12-12"
+  "updated": "2026-12-14"
 };
