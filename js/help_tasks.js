@@ -3,9 +3,9 @@ window.HELP_TASKS = {
  "updated": "2026-12-16",
  "by_space": {
   "csu-campus": {
-   "phenology": 1989,
+   "phenology": 1987,
    "pollinator_plants": 868,
-   "needs_id": 2925
+   "needs_id": 2924
   },
   "environmental-learning-center": {
    "phenology": 2119,
@@ -38,9 +38,9 @@ window.HELP_TASKS = {
    "needs_id": 558
   },
   "mcmurry": {
-   "phenology": 624,
+   "phenology": 625,
    "pollinator_plants": 57,
-   "needs_id": 457
+   "needs_id": 458
   },
   "kingfisher-point": {
    "phenology": 536,
@@ -55,7 +55,7 @@ window.HELP_TASKS = {
   "pineridge": {
    "phenology": 3237,
    "pollinator_plants": 290,
-   "needs_id": 1987
+   "needs_id": 1988
   },
   "maxwell": {
    "phenology": 977,
@@ -88,7 +88,7 @@ window.HELP_TASKS = {
    "needs_id": 156
   },
   "csu-biology": {
-   "phenology": 123,
+   "phenology": 122,
    "pollinator_plants": 57,
    "needs_id": 225
   }

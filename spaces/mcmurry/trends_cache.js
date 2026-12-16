@@ -4,9 +4,9 @@ const TRENDS_CACHE = {
   "cumulative": true,
   "interval": "month",
   "latest": {
-    "observations": 1154,
-    "observers": 234,
-    "species": 384
+    "observations": 1155,
+    "observers": 235,
+    "species": 385
   },
   "observations": {
     "2016-04": 1,
@@ -441,5 +441,5 @@ const TRENDS_CACHE = {
       }
     ]
   },
-  "updated": "2026-12-10"
+  "updated": "2026-12-16"
 };
