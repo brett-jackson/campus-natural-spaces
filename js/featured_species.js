@@ -18,7 +18,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 1,
     "spaces": 1,
-    "score": 0.125918
+    "score": 0.125891
    },
    {
     "taxon_id": 77596,
@@ -31,7 +31,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 6,
     "spaces": 3,
-    "score": 0.115348
+    "score": 0.115322
    },
    {
     "taxon_id": 67771,
@@ -44,7 +44,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 70,
     "spaces": 2,
-    "score": 0.108713
+    "score": 0.10869
    },
    {
     "taxon_id": 169454,
@@ -57,7 +57,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 54,
     "spaces": 3,
-    "score": 0.096803
+    "score": 0.096781
    },
    {
     "taxon_id": 322972,
@@ -70,7 +70,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 112,
     "spaces": 4,
-    "score": 0.080406
+    "score": 0.080387
    },
    {
     "taxon_id": 261351,
@@ -83,7 +83,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 13,
     "spaces": 3,
-    "score": 0.031918
+    "score": 0.031911
    },
    {
     "taxon_id": 84752,
@@ -96,7 +96,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 42,
     "spaces": 4,
-    "score": 0.030191
+    "score": 0.030184
    },
    {
     "taxon_id": 127669,
@@ -109,7 +109,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 16,
     "spaces": 1,
-    "score": 0.027398
+    "score": 0.027392
    },
    {
     "taxon_id": 46020,
@@ -122,7 +122,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 354,
     "spaces": 10,
-    "score": 0.026654
+    "score": 0.026647
    },
    {
     "taxon_id": 63518,
@@ -135,7 +135,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 29,
     "spaces": 4,
-    "score": 0.018315
+    "score": 0.018311
    }
   ],
   "environmental-learning-center": [
@@ -150,7 +150,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 19,
     "spaces": 1,
-    "score": 0.047701
+    "score": 0.047714
    },
    {
     "taxon_id": 76655,
@@ -163,7 +163,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 3,
     "spaces": 3,
-    "score": 0.036754
+    "score": 0.036766
    },
    {
     "taxon_id": 82425,
@@ -176,7 +176,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 20,
     "spaces": 2,
-    "score": 0.031045
+    "score": 0.031054
    },
    {
     "taxon_id": 29044,
@@ -189,7 +189,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 35,
     "spaces": 3,
-    "score": 0.029568
+    "score": 0.029577
    },
    {
     "taxon_id": 42223,
@@ -202,7 +202,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 110,
     "spaces": 7,
-    "score": 0.026211
+    "score": 0.02622
    },
    {
     "taxon_id": 362134,
@@ -215,7 +215,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 11,
     "spaces": 1,
-    "score": 0.024264
+    "score": 0.024271
    },
    {
     "taxon_id": 79054,
@@ -228,7 +228,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 27,
     "spaces": 4,
-    "score": 0.02136
+    "score": 0.021367
    },
    {
     "taxon_id": 906,
@@ -241,7 +241,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 68,
     "spaces": 9,
-    "score": 0.011599
+    "score": 0.011603
    },
    {
     "taxon_id": 29305,
@@ -254,7 +254,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 6,
     "spaces": 1,
-    "score": 0.011207
+    "score": 0.011211
    },
    {
     "taxon_id": 10470,
@@ -267,7 +267,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 30,
     "spaces": 8,
-    "score": 0.010538
+    "score": 0.010541
    }
   ],
   "red-fox-meadows": [
@@ -508,6 +508,19 @@ window.FEATURED_SPECIES = {
     "score": 0.033135
    },
    {
+    "taxon_id": 42220,
+    "name": "Odocoileus hemionus",
+    "common_name": "Mule Deer",
+    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/42633041/square.jpg",
+    "attribution": "(c) Oregon Department of Fish & Wildlife, some rights reserved (CC BY-SA)",
+    "count": 1,
+    "ebird_count": 0,
+    "ebird_only": false,
+    "research_grade": 1,
+    "spaces": 9,
+    "score": 0.024423
+   },
+   {
     "taxon_id": 60541,
     "name": "Yucca glauca",
     "common_name": "Great Plains yucca",
@@ -519,19 +532,6 @@ window.FEATURED_SPECIES = {
     "research_grade": 1,
     "spaces": 8,
     "score": 0.024318
-   },
-   {
-    "taxon_id": 42220,
-    "name": "Odocoileus hemionus",
-    "common_name": "Mule Deer",
-    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/42633041/square.jpg",
-    "attribution": "(c) Oregon Department of Fish & Wildlife, some rights reserved (CC BY-SA)",
-    "count": 1,
-    "ebird_count": 0,
-    "ebird_only": false,
-    "research_grade": 1,
-    "spaces": 9,
-    "score": 0.024224
    }
   ],
   "ross": [
