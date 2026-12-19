@@ -120,7 +120,7 @@ window.FEATURED_SPECIES = {
     "count": 357,
     "ebird_count": 0,
     "ebird_only": false,
-    "research_grade": 354,
+    "research_grade": 356,
     "spaces": 10,
     "score": 0.026828
    },
