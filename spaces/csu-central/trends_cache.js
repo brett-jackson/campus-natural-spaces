@@ -6,7 +6,7 @@ const TRENDS_CACHE = {
   "latest": {
     "observations": 1911,
     "observers": 461,
-    "species": 516
+    "species": 517
   },
   "observations": {
     "2013-08": 1,
@@ -493,7 +493,7 @@ const TRENDS_CACHE = {
     "2026-08": 477,
     "2026-09": 499,
     "2026-10": 507,
-    "2026-11": 511
+    "2026-11": 512
   },
   "top_observers": {
     "observations": [
@@ -537,5 +537,5 @@ const TRENDS_CACHE = {
       }
     ]
   },
-  "updated": "2026-12-19"
+  "updated": "2026-12-21"
 };
