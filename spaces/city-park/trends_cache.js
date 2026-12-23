@@ -1608,7 +1608,7 @@ const TRENDS_CACHE = {
         "species_count": 31
       },
       {
-        "icon_url": "",
+        "icon_url": "https://static.inaturalist.org/attachments/users/icons/4793468/30b7723962f0980f1a66308cd06b82f1-medium.jpg?1797987546",
         "login": "edward_raynor",
         "observation_count": 147,
         "species_count": 81
@@ -1622,7 +1622,7 @@ const TRENDS_CACHE = {
     ],
     "species": [
       {
-        "icon_url": "",
+        "icon_url": "https://static.inaturalist.org/attachments/users/icons/4793468/30b7723962f0980f1a66308cd06b82f1-medium.jpg?1797987546",
         "login": "edward_raynor",
         "observation_count": 147,
         "species_count": 81
@@ -1641,5 +1641,5 @@ const TRENDS_CACHE = {
       }
     ]
   },
-  "updated": "2026-12-21"
+  "updated": "2026-12-23"
 };
