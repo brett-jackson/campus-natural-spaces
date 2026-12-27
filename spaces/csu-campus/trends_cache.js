@@ -4,7 +4,7 @@ const TRENDS_CACHE = {
   "cumulative": true,
   "interval": "month",
   "latest": {
-    "observations": 7650,
+    "observations": 7651,
     "observers": 1122,
     "species": 1101
   },
@@ -1866,15 +1866,15 @@ const TRENDS_CACHE = {
     "2024-01": 701,
     "2024-02": 705,
     "2024-03": 708,
-    "2024-04": 727,
-    "2024-05": 745,
-    "2024-06": 759,
-    "2024-07": 776,
-    "2024-08": 781,
-    "2024-09": 791,
-    "2024-10": 802,
-    "2024-11": 804,
-    "2024-12": 804,
+    "2024-04": 728,
+    "2024-05": 746,
+    "2024-06": 760,
+    "2024-07": 777,
+    "2024-08": 782,
+    "2024-09": 792,
+    "2024-10": 803,
+    "2024-11": 805,
+    "2024-12": 805,
     "2025-01": 805,
     "2025-02": 807,
     "2025-03": 811,
@@ -1917,7 +1917,7 @@ const TRENDS_CACHE = {
         "icon_url": "https://static.inaturalist.org/attachments/users/icons/7876001/cf46ea5950b89100a092cdd99d9b7fad-medium.jpeg?1733199174",
         "login": "henry-holden",
         "observation_count": 225,
-        "species_count": 113
+        "species_count": 114
       }
     ],
     "species": [
@@ -1931,7 +1931,7 @@ const TRENDS_CACHE = {
         "icon_url": "https://static.inaturalist.org/attachments/users/icons/7876001/cf46ea5950b89100a092cdd99d9b7fad-medium.jpeg?1733199174",
         "login": "henry-holden",
         "observation_count": 225,
-        "species_count": 113
+        "species_count": 114
       },
       {
         "icon_url": "https://static.inaturalist.org/attachments/users/icons/3133739/medium.jpeg?1591466738",
@@ -1941,5 +1941,5 @@ const TRENDS_CACHE = {
       }
     ]
   },
-  "updated": "2026-12-24"
+  "updated": "2026-12-27"
 };
