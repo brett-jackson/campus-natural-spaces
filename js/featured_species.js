@@ -18,7 +18,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 1,
     "spaces": 1,
-    "score": 0.125615
+    "score": 0.125594
    },
    {
     "taxon_id": 77596,
@@ -31,7 +31,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 6,
     "spaces": 3,
-    "score": 0.115073
+    "score": 0.115054
    },
    {
     "taxon_id": 67771,
@@ -44,7 +44,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 70,
     "spaces": 2,
-    "score": 0.108453
+    "score": 0.108435
    },
    {
     "taxon_id": 169454,
@@ -57,7 +57,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 54,
     "spaces": 3,
-    "score": 0.096572
+    "score": 0.096556
    },
    {
     "taxon_id": 322972,
@@ -65,12 +65,12 @@ window.FEATURED_SPECIES = {
     "common_name": "Hackberry Nipplegall Psyllid",
     "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/51115926/square.jpeg",
     "attribution": "(c) Douglas Goldman, some rights reserved (CC BY-SA), uploaded by Douglas Goldman",
-    "count": 118,
+    "count": 119,
     "ebird_count": 0,
     "ebird_only": false,
     "research_grade": 112,
     "spaces": 4,
-    "score": 0.080219
+    "score": 0.081075
    },
    {
     "taxon_id": 261351,
@@ -83,7 +83,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 13,
     "spaces": 3,
-    "score": 0.031843
+    "score": 0.031838
    },
    {
     "taxon_id": 84752,
@@ -96,7 +96,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 42,
     "spaces": 4,
-    "score": 0.030121
+    "score": 0.030116
    },
    {
     "taxon_id": 127669,
@@ -109,7 +109,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 16,
     "spaces": 1,
-    "score": 0.027333
+    "score": 0.027329
    },
    {
     "taxon_id": 46020,
@@ -122,7 +122,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 358,
     "spaces": 10,
-    "score": 0.02682
+    "score": 0.026816
    },
    {
     "taxon_id": 63518,
@@ -135,7 +135,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 29,
     "spaces": 4,
-    "score": 0.018273
+    "score": 0.01827
    }
   ],
   "environmental-learning-center": [
@@ -150,7 +150,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 19,
     "spaces": 1,
-    "score": 0.047244
+    "score": 0.04722
    },
    {
     "taxon_id": 76655,
@@ -163,7 +163,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 3,
     "spaces": 3,
-    "score": 0.036388
+    "score": 0.036369
    },
    {
     "taxon_id": 82425,
@@ -176,7 +176,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 20,
     "spaces": 2,
-    "score": 0.030741
+    "score": 0.030725
    },
    {
     "taxon_id": 29044,
@@ -189,7 +189,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 35,
     "spaces": 3,
-    "score": 0.029259
+    "score": 0.029243
    },
    {
     "taxon_id": 42223,
@@ -197,12 +197,12 @@ window.FEATURED_SPECIES = {
     "common_name": "White-tailed Deer",
     "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/110157765/square.jpg",
     "attribution": "(c) jefferykarafa, some rights reserved (CC BY-NC), uploaded by jefferykarafa",
-    "count": 117,
+    "count": 118,
     "ebird_count": 0,
     "ebird_only": false,
-    "research_grade": 111,
+    "research_grade": 113,
     "spaces": 7,
-    "score": 0.026604
+    "score": 0.026935
    },
    {
     "taxon_id": 362134,
@@ -215,7 +215,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 11,
     "spaces": 1,
-    "score": 0.024028
+    "score": 0.024015
    },
    {
     "taxon_id": 79054,
@@ -228,7 +228,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 27,
     "spaces": 4,
-    "score": 0.021138
+    "score": 0.021126
    },
    {
     "taxon_id": 906,
@@ -241,7 +241,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 68,
     "spaces": 9,
-    "score": 0.011477
+    "score": 0.01147
    },
    {
     "taxon_id": 29305,
@@ -254,7 +254,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 6,
     "spaces": 1,
-    "score": 0.011095
+    "score": 0.011089
    },
    {
     "taxon_id": 10470,
@@ -267,7 +267,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 30,
     "spaces": 8,
-    "score": 0.010435
+    "score": 0.010429
    }
   ],
   "red-fox-meadows": [
@@ -282,7 +282,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 2,
     "spaces": 1,
-    "score": 0.071054
+    "score": 0.071057
    },
    {
     "taxon_id": 9083,
@@ -308,7 +308,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 0,
     "spaces": 4,
-    "score": 0.02656
+    "score": 0.026562
    },
    {
     "taxon_id": 28378,
@@ -321,7 +321,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 8,
     "spaces": 4,
-    "score": 0.024194
+    "score": 0.024196
    },
    {
     "taxon_id": 104429,
@@ -334,7 +334,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 1,
     "spaces": 1,
-    "score": 0.023175
+    "score": 0.023177
    },
    {
     "taxon_id": 130983,
@@ -347,7 +347,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 2,
     "spaces": 1,
-    "score": 0.023175
+    "score": 0.023177
    },
    {
     "taxon_id": 113516,
@@ -360,7 +360,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 2,
     "spaces": 1,
-    "score": 0.023175
+    "score": 0.023177
    },
    {
     "taxon_id": 1360278,
@@ -373,7 +373,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 2,
     "spaces": 1,
-    "score": 0.023175
+    "score": 0.023177
    },
    {
     "taxon_id": 57730,
@@ -386,7 +386,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 7,
     "spaces": 4,
-    "score": 0.020874
+    "score": 0.020876
    },
    {
     "taxon_id": 113526,
@@ -399,7 +399,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 14,
     "spaces": 7,
-    "score": 0.019612
+    "score": 0.019614
    }
   ],
   "fischer": [
@@ -414,7 +414,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 3,
     "spaces": 4,
-    "score": 0.433102
+    "score": 0.43312
    },
    {
     "taxon_id": 53034,
@@ -427,7 +427,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 1,
     "spaces": 4,
-    "score": 0.156249
+    "score": 0.156255
    },
    {
     "taxon_id": 326155,
@@ -440,7 +440,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 1,
     "spaces": 5,
-    "score": 0.106665
+    "score": 0.10667
    },
    {
     "taxon_id": 28378,
@@ -453,7 +453,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 1,
     "spaces": 4,
-    "score": 0.106474
+    "score": 0.10648
    },
    {
     "taxon_id": 78241,
@@ -466,7 +466,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 1,
     "spaces": 5,
-    "score": 0.104604
+    "score": 0.104609
    },
    {
     "taxon_id": 48618,
@@ -479,7 +479,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 1,
     "spaces": 8,
-    "score": 0.037337
+    "score": 0.037339
    },
    {
     "taxon_id": 5196,
@@ -505,7 +505,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 1,
     "spaces": 9,
-    "score": 0.033162
+    "score": 0.033164
    },
    {
     "taxon_id": 42220,
@@ -518,7 +518,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 1,
     "spaces": 9,
-    "score": 0.024451
+    "score": 0.024452
    },
    {
     "taxon_id": 60541,
@@ -531,7 +531,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 1,
     "spaces": 8,
-    "score": 0.024236
+    "score": 0.024238
    }
   ],
   "ross": [
@@ -546,7 +546,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 54,
     "spaces": 10,
-    "score": 0.127523
+    "score": 0.127529
    },
    {
     "taxon_id": 52673,
@@ -559,7 +559,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 1,
     "spaces": 2,
-    "score": 0.089931
+    "score": 0.089935
    },
    {
     "taxon_id": 63870,
@@ -572,7 +572,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 2,
     "spaces": 3,
-    "score": 0.080175
+    "score": 0.080179
    },
    {
     "taxon_id": 126600,
@@ -585,7 +585,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 1,
     "spaces": 4,
-    "score": 0.036447
+    "score": 0.036449
    },
    {
     "taxon_id": 58896,
@@ -598,7 +598,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 4,
     "spaces": 6,
-    "score": 0.020627
+    "score": 0.02063
    },
    {
     "taxon_id": 76091,
@@ -611,7 +611,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 1,
     "spaces": 2,
-    "score": 0.018862
+    "score": 0.018863
    },
    {
     "taxon_id": 168648,
@@ -624,7 +624,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 1,
     "spaces": 2,
-    "score": 0.018862
+    "score": 0.018863
    },
    {
     "taxon_id": 203866,
@@ -637,7 +637,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 2,
     "spaces": 3,
-    "score": 0.018503
+    "score": 0.018504
    },
    {
     "taxon_id": 93897,
@@ -650,7 +650,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 1,
     "spaces": 3,
-    "score": 0.01089
+    "score": 0.010891
    },
    {
     "taxon_id": 61495,
@@ -663,7 +663,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 1,
     "spaces": 3,
-    "score": 0.01089
+    "score": 0.010891
    }
   ],
   "city-park": [
@@ -678,7 +678,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 9,
     "spaces": 1,
-    "score": 0.071144
+    "score": 0.071147
    },
    {
     "taxon_id": 7107,
@@ -691,7 +691,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 84,
     "spaces": 9,
-    "score": 0.055067
+    "score": 0.05507
    },
    {
     "taxon_id": 4224,
@@ -717,7 +717,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 5,
     "spaces": 1,
-    "score": 0.030576
+    "score": 0.030578
    },
    {
     "taxon_id": 1090261,
@@ -730,7 +730,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 5,
     "spaces": 2,
-    "score": 0.028271
+    "score": 0.028273
    },
    {
     "taxon_id": 1454382,
@@ -743,7 +743,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 80,
     "spaces": 10,
-    "score": 0.025296
+    "score": 0.025298
    },
    {
     "taxon_id": 28378,
@@ -756,7 +756,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 13,
     "spaces": 4,
-    "score": 0.020095
+    "score": 0.020096
    },
    {
     "taxon_id": 558438,
@@ -769,7 +769,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 28,
     "spaces": 8,
-    "score": 0.016887
+    "score": 0.016888
    },
    {
     "taxon_id": 4334,
@@ -782,7 +782,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 69,
     "spaces": 10,
-    "score": 0.016221
+    "score": 0.016223
    },
    {
     "taxon_id": 7087,
@@ -810,7 +810,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 45,
     "spaces": 9,
-    "score": 0.041754
+    "score": 0.041756
    },
    {
     "taxon_id": 5416,
@@ -823,7 +823,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 4,
     "spaces": 1,
-    "score": 0.032282
+    "score": 0.032284
    },
    {
     "taxon_id": 145300,
@@ -849,7 +849,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 4,
     "spaces": 2,
-    "score": 0.019525
+    "score": 0.019526
    },
    {
     "taxon_id": 116735,
@@ -862,7 +862,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 7,
     "spaces": 4,
-    "score": 0.01856
+    "score": 0.018562
    },
    {
     "taxon_id": 76451,
@@ -875,7 +875,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 7,
     "spaces": 4,
-    "score": 0.016651
+    "score": 0.016652
    },
    {
     "taxon_id": 27137,
@@ -888,7 +888,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 4,
     "spaces": 2,
-    "score": 0.014565
+    "score": 0.014566
    },
    {
     "taxon_id": 120015,
@@ -901,7 +901,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 1,
     "spaces": 1,
-    "score": 0.013539
+    "score": 0.01354
    },
    {
     "taxon_id": 70010,
@@ -914,7 +914,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 1,
     "spaces": 1,
-    "score": 0.013539
+    "score": 0.01354
    },
    {
     "taxon_id": 63870,
@@ -927,7 +927,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 1,
     "spaces": 3,
-    "score": 0.013493
+    "score": 0.013494
    }
   ],
   "mcmurry": [
@@ -955,7 +955,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 62,
     "spaces": 7,
-    "score": 0.083542
+    "score": 0.083301
    },
    {
     "taxon_id": 120007,
@@ -968,7 +968,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 2,
     "spaces": 1,
-    "score": 0.047161
+    "score": 0.047163
    },
    {
     "taxon_id": 57730,
@@ -981,7 +981,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 11,
     "spaces": 4,
-    "score": 0.03629
+    "score": 0.036293
    },
    {
     "taxon_id": 63547,
@@ -994,7 +994,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 13,
     "spaces": 6,
-    "score": 0.023995
+    "score": 0.023997
    },
    {
     "taxon_id": 42051,
@@ -1007,7 +1007,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 9,
     "spaces": 6,
-    "score": 0.022391
+    "score": 0.022393
    },
    {
     "taxon_id": 117440,
@@ -1020,7 +1020,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 2,
     "spaces": 1,
-    "score": 0.020044
+    "score": 0.020045
    },
    {
     "taxon_id": 28403,
@@ -1033,7 +1033,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 2,
     "spaces": 1,
-    "score": 0.020044
+    "score": 0.020045
    },
    {
     "taxon_id": 43794,
@@ -1046,7 +1046,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 9,
     "spaces": 5,
-    "score": 0.019203
+    "score": 0.019205
    },
    {
     "taxon_id": 169718,
@@ -1059,7 +1059,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 0,
     "spaces": 2,
-    "score": 0.017853
+    "score": 0.017855
    }
   ],
   "kingfisher-point": [
@@ -1074,7 +1074,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 4,
     "spaces": 1,
-    "score": 0.04945
+    "score": 0.049452
    },
    {
     "taxon_id": 1194772,
@@ -1087,7 +1087,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 4,
     "spaces": 1,
-    "score": 0.04945
+    "score": 0.049452
    },
    {
     "taxon_id": 136563,
@@ -1100,7 +1100,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 9,
     "spaces": 5,
-    "score": 0.030951
+    "score": 0.030953
    },
    {
     "taxon_id": 164672,
@@ -1113,7 +1113,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 3,
     "spaces": 3,
-    "score": 0.028008
+    "score": 0.028009
    },
    {
     "taxon_id": 119936,
@@ -1126,7 +1126,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 3,
     "spaces": 2,
-    "score": 0.027253
+    "score": 0.027254
    },
    {
     "taxon_id": 155274,
@@ -1139,7 +1139,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 2,
     "spaces": 1,
-    "score": 0.021048
+    "score": 0.021049
    },
    {
     "taxon_id": 790446,
@@ -1152,7 +1152,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 2,
     "spaces": 1,
-    "score": 0.021048
+    "score": 0.021049
    },
    {
     "taxon_id": 60347,
@@ -1165,7 +1165,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 10,
     "spaces": 4,
-    "score": 0.02001
+    "score": 0.020013
    },
    {
     "taxon_id": 128994,
@@ -1178,7 +1178,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 6,
     "spaces": 5,
-    "score": 0.017497
+    "score": 0.017498
    },
    {
     "taxon_id": 68138,
@@ -1191,7 +1191,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 14,
     "spaces": 7,
-    "score": 0.01734
+    "score": 0.017341
    }
   ],
   "riverbend-ponds": [
@@ -1245,7 +1245,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 34,
     "spaces": 2,
-    "score": 0.075606
+    "score": 0.075584
    },
    {
     "taxon_id": 39773,
@@ -1258,7 +1258,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 56,
     "spaces": 5,
-    "score": 0.044937
+    "score": 0.044924
    },
    {
     "taxon_id": 49399,
@@ -1271,7 +1271,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 2,
     "spaces": 2,
-    "score": 0.022882
+    "score": 0.022875
    },
    {
     "taxon_id": 29306,
@@ -1284,7 +1284,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 11,
     "spaces": 2,
-    "score": 0.018476
+    "score": 0.01847
    },
    {
     "taxon_id": 125381,
@@ -1297,7 +1297,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 31,
     "spaces": 5,
-    "score": 0.017342
+    "score": 0.017337
    },
    {
     "taxon_id": 60347,
@@ -1310,7 +1310,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 29,
     "spaces": 4,
-    "score": 0.015249
+    "score": 0.015244
    },
    {
     "taxon_id": 51271,
@@ -1323,7 +1323,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 16,
     "spaces": 4,
-    "score": 0.013053
+    "score": 0.013049
    }
   ],
   "pineridge": [
@@ -1338,7 +1338,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 145,
     "spaces": 1,
-    "score": 0.497471
+    "score": 0.497365
    },
    {
     "taxon_id": 46179,
@@ -1351,7 +1351,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 240,
     "spaces": 4,
-    "score": 0.173686
+    "score": 0.173648
    },
    {
     "taxon_id": 169844,
@@ -1364,7 +1364,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 28,
     "spaces": 1,
-    "score": 0.104933
+    "score": 0.104911
    },
    {
     "taxon_id": 159025,
@@ -1377,7 +1377,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 36,
     "spaces": 1,
-    "score": 0.095355
+    "score": 0.095335
    },
    {
     "taxon_id": 165801,
@@ -1390,7 +1390,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 22,
     "spaces": 1,
-    "score": 0.085908
+    "score": 0.08589
    },
    {
     "taxon_id": 166743,
@@ -1403,7 +1403,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 44,
     "spaces": 2,
-    "score": 0.058369
+    "score": 0.058356
    },
    {
     "taxon_id": 120507,
@@ -1416,7 +1416,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 68,
     "spaces": 2,
-    "score": 0.056701
+    "score": 0.056688
    },
    {
     "taxon_id": 165309,
@@ -1427,9 +1427,9 @@ window.FEATURED_SPECIES = {
     "count": 23,
     "ebird_count": 0,
     "ebird_only": false,
-    "research_grade": 10,
+    "research_grade": 17,
     "spaces": 1,
-    "score": 0.055535
+    "score": 0.055523
    },
    {
     "taxon_id": 52378,
@@ -1442,7 +1442,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 46,
     "spaces": 2,
-    "score": 0.052012
+    "score": 0.052001
    },
    {
     "taxon_id": 158756,
@@ -1455,7 +1455,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 34,
     "spaces": 2,
-    "score": 0.050926
+    "score": 0.050915
    }
   ],
   "maxwell": [
@@ -1470,7 +1470,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 40,
     "spaces": 2,
-    "score": 0.285959
+    "score": 0.285979
    },
    {
     "taxon_id": 46179,
@@ -1483,7 +1483,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 41,
     "spaces": 4,
-    "score": 0.120275
+    "score": 0.120288
    },
    {
     "taxon_id": 163256,
@@ -1496,7 +1496,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 4,
     "spaces": 2,
-    "score": 0.096439
+    "score": 0.096442
    },
    {
     "taxon_id": 165348,
@@ -1509,7 +1509,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 1,
     "spaces": 1,
-    "score": 0.087384
+    "score": 0.087387
    },
    {
     "taxon_id": 79495,
@@ -1522,7 +1522,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 6,
     "spaces": 3,
-    "score": 0.068977
+    "score": 0.068981
    },
    {
     "taxon_id": 52378,
@@ -1535,7 +1535,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 10,
     "spaces": 2,
-    "score": 0.04812
+    "score": 0.048125
    },
    {
     "taxon_id": 169842,
@@ -1548,7 +1548,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 2,
     "spaces": 1,
-    "score": 0.047221
+    "score": 0.047223
    },
    {
     "taxon_id": 81526,
@@ -1561,7 +1561,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 6,
     "spaces": 3,
-    "score": 0.044801
+    "score": 0.044803
    },
    {
     "taxon_id": 76630,
@@ -1574,7 +1574,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 3,
     "spaces": 2,
-    "score": 0.041423
+    "score": 0.041425
    },
    {
     "taxon_id": 78269,
@@ -1587,7 +1587,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 7,
     "spaces": 4,
-    "score": 0.038152
+    "score": 0.038155
    }
   ],
   "csu-lagoon": [
@@ -1602,7 +1602,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 54,
     "spaces": 1,
-    "score": 0.867422
+    "score": 0.867473
    },
    {
     "taxon_id": 63329,
@@ -1615,7 +1615,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 1,
     "spaces": 1,
-    "score": 0.507182
+    "score": 0.507215
    },
    {
     "taxon_id": 77596,
@@ -1628,7 +1628,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 4,
     "spaces": 2,
-    "score": 0.490905
+    "score": 0.490943
    },
    {
     "taxon_id": 322972,
@@ -1641,7 +1641,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 109,
     "spaces": 4,
-    "score": 0.174232
+    "score": 0.167515
    },
    {
     "taxon_id": 63337,
@@ -1654,7 +1654,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 0,
     "spaces": 1,
-    "score": 0.118084
+    "score": 0.118094
    },
    {
     "taxon_id": 121968,
@@ -1667,7 +1667,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 11,
     "spaces": 1,
-    "score": 0.067929
+    "score": 0.067936
    },
    {
     "taxon_id": 9096,
@@ -1693,7 +1693,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 5,
     "spaces": 1,
-    "score": 0.052381
+    "score": 0.052386
    },
    {
     "taxon_id": 64989,
@@ -1706,7 +1706,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 48,
     "spaces": 4,
-    "score": 0.044662
+    "score": 0.044669
    },
    {
     "taxon_id": 7107,
@@ -1734,7 +1734,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 9,
     "spaces": 1,
-    "score": 0.036804
+    "score": 0.036809
    },
    {
     "taxon_id": 14801,
@@ -1760,7 +1760,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 4,
     "spaces": 1,
-    "score": 0.031407
+    "score": 0.031411
    },
    {
     "taxon_id": 71257,
@@ -1773,7 +1773,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 19,
     "spaces": 3,
-    "score": 0.027144
+    "score": 0.027149
    },
    {
     "taxon_id": 125381,
@@ -1786,7 +1786,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 6,
     "spaces": 1,
-    "score": 0.02116
+    "score": 0.021163
    },
    {
     "taxon_id": 60251,
@@ -1799,7 +1799,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 21,
     "spaces": 4,
-    "score": 0.017471
+    "score": 0.017474
    },
    {
     "taxon_id": 122603,
@@ -1812,7 +1812,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 3,
     "spaces": 1,
-    "score": 0.016368
+    "score": 0.01637
    },
    {
     "taxon_id": 78887,
@@ -1825,7 +1825,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 0,
     "spaces": 2,
-    "score": 0.011926
+    "score": 0.011928
    },
    {
     "taxon_id": 47726,
@@ -1838,7 +1838,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 4,
     "spaces": 1,
-    "score": 0.011856
+    "score": 0.011858
    },
    {
     "taxon_id": 76806,
@@ -1851,7 +1851,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 1,
     "spaces": 1,
-    "score": 0.011856
+    "score": 0.011858
    }
   ],
   "csu-arboretum": [
@@ -1866,7 +1866,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 27,
     "spaces": 2,
-    "score": 0.147929
+    "score": 0.147939
    },
    {
     "taxon_id": 48549,
@@ -1879,7 +1879,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 14,
     "spaces": 1,
-    "score": 0.106954
+    "score": 0.106963
    },
    {
     "taxon_id": 508048,
@@ -1892,7 +1892,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 42,
     "spaces": 4,
-    "score": 0.067214
+    "score": 0.06722
    },
    {
     "taxon_id": 121823,
@@ -1905,7 +1905,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 5,
     "spaces": 1,
-    "score": 0.035806
+    "score": 0.03581
    },
    {
     "taxon_id": 145239,
@@ -1931,7 +1931,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 10,
     "spaces": 3,
-    "score": 0.026985
+    "score": 0.026988
    },
    {
     "taxon_id": 116377,
@@ -1944,7 +1944,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 12,
     "spaces": 3,
-    "score": 0.023989
+    "score": 0.023992
    },
    {
     "taxon_id": 56318,
@@ -1957,7 +1957,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 7,
     "spaces": 2,
-    "score": 0.021423
+    "score": 0.021426
    },
    {
     "taxon_id": 145224,
@@ -1998,7 +1998,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 5,
     "spaces": 2,
-    "score": 0.069789
+    "score": 0.069795
    },
    {
     "taxon_id": 372571,
@@ -2011,7 +2011,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 2,
     "spaces": 1,
-    "score": 0.052665
+    "score": 0.052669
    },
    {
     "taxon_id": 219965,
@@ -2024,7 +2024,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 2,
     "spaces": 1,
-    "score": 0.052665
+    "score": 0.052669
    },
    {
     "taxon_id": 154683,
@@ -2037,7 +2037,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 2,
     "spaces": 1,
-    "score": 0.052665
+    "score": 0.052669
    },
    {
     "taxon_id": 119550,
@@ -2050,7 +2050,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 3,
     "spaces": 2,
-    "score": 0.04442
+    "score": 0.044423
    },
    {
     "taxon_id": 126206,
@@ -2063,7 +2063,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 3,
     "spaces": 2,
-    "score": 0.038757
+    "score": 0.038761
    },
    {
     "taxon_id": 472392,
@@ -2076,7 +2076,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 2,
     "spaces": 2,
-    "score": 0.025838
+    "score": 0.025841
    },
    {
     "taxon_id": 425250,
@@ -2089,7 +2089,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 2,
     "spaces": 2,
-    "score": 0.025838
+    "score": 0.025841
    },
    {
     "taxon_id": 509353,
@@ -2102,7 +2102,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 1,
     "spaces": 1,
-    "score": 0.02107
+    "score": 0.021072
    },
    {
     "taxon_id": 217680,
@@ -2115,7 +2115,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 1,
     "spaces": 1,
-    "score": 0.02107
+    "score": 0.021072
    }
   ],
   "csu-plant-growth": [
@@ -2143,7 +2143,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 0,
     "spaces": 1,
-    "score": 0.12912
+    "score": 0.129128
    },
    {
     "taxon_id": 52821,
@@ -2156,7 +2156,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 5,
     "spaces": 2,
-    "score": 0.110581
+    "score": 0.110588
    },
    {
     "taxon_id": 503942,
@@ -2169,7 +2169,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 2,
     "spaces": 1,
-    "score": 0.090175
+    "score": 0.090181
    },
    {
     "taxon_id": 76907,
@@ -2182,7 +2182,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 5,
     "spaces": 2,
-    "score": 0.066139
+    "score": 0.066145
    },
    {
     "taxon_id": 58776,
@@ -2195,7 +2195,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 1,
     "spaces": 1,
-    "score": 0.053854
+    "score": 0.053858
    },
    {
     "taxon_id": 166444,
@@ -2208,7 +2208,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 1,
     "spaces": 1,
-    "score": 0.053854
+    "score": 0.053858
    },
    {
     "taxon_id": 261301,
@@ -2221,7 +2221,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 1,
     "spaces": 1,
-    "score": 0.053854
+    "score": 0.053858
    },
    {
     "taxon_id": 55544,
@@ -2234,7 +2234,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 3,
     "spaces": 2,
-    "score": 0.045443
+    "score": 0.045447
    },
    {
     "taxon_id": 59008,
@@ -2247,7 +2247,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 1,
     "spaces": 2,
-    "score": 0.029836
+    "score": 0.02984
    }
   ],
   "csu-biology": [
@@ -2262,7 +2262,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 11,
     "spaces": 3,
-    "score": 0.066481
+    "score": 0.066222
    },
    {
     "taxon_id": 130379,
@@ -2275,7 +2275,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 3,
     "spaces": 1,
-    "score": 0.054609
+    "score": 0.054404
    },
    {
     "taxon_id": 79488,
@@ -2288,7 +2288,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 3,
     "spaces": 2,
-    "score": 0.026803
+    "score": 0.026697
    },
    {
     "taxon_id": 4756,
@@ -2314,7 +2314,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 1,
     "spaces": 2,
-    "score": 0.022896
+    "score": 0.022801
    },
    {
     "taxon_id": 53227,
@@ -2327,7 +2327,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 11,
     "spaces": 4,
-    "score": 0.018342
+    "score": 0.018251
    },
    {
     "taxon_id": 77312,
@@ -2340,7 +2340,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 2,
     "spaces": 2,
-    "score": 0.015264
+    "score": 0.015201
    },
    {
     "taxon_id": 60287,
@@ -2353,7 +2353,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 2,
     "spaces": 2,
-    "score": 0.012659
+    "score": 0.012603
    },
    {
     "taxon_id": 68269,
@@ -2366,7 +2366,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 1,
     "spaces": 1,
-    "score": 0.012447
+    "score": 0.012396
    },
    {
     "taxon_id": 172873,
@@ -2379,7 +2379,7 @@ window.FEATURED_SPECIES = {
     "ebird_only": false,
     "research_grade": 1,
     "spaces": 1,
-    "score": 0.012447
+    "score": 0.012396
    }
   ]
  }
